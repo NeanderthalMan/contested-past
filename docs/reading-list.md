@@ -39,7 +39,8 @@ This list is a starting point chosen by someone who knows how the debate went. T
 
 - There are no excavation reports for Clovis sites. The double-standards question cannot be answered without them.
 - Dillehay's two-volume Monte Verde site report is missing. It is the main evidence behind the 1997 acceptance.
-- The Monte Verde team's 2026 rebuttal is [on Zenodo](https://zenodo.org/records/20014451) and should probably be added.
+- The Monte Verde team's 2026 rebuttal should be added. It has been revised several times; the newest copy found is [version 7 on Zenodo](https://zenodo.org/records/21285128), dated 2026-07-09. It is a self-published rebuttal, not a journal article.
+- [Three critiques](https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf) of the 2026 redating, hosted by Texas A&M, should be added too.
 - Everything listed is in English. Much South American work is in Spanish or Portuguese.
 - Some comments and replies are missing, such as Mead (1980) on Meadowcroft, so the list does not yet meet selection rule 4.
 - Only five have a confirmed free legal copy (checked 2027-01-01): Goldberg 2009, Bennett 2021, Shillito 2020, Surovell 2022 and Holliday 2025. OpenAlex also lists one for Gilbert 2008, but that page holds only the abstract and a link marked open access to the journal's own site, which is still to be tried. None of the pre-1997 papers do.
