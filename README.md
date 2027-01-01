@@ -1,14 +1,14 @@
 # Contested Past
 
-Who claimed what about the ancient world, and on what evidence. Website: https://neanderthalman.github.io/contested-past/
+Who claimed what, and on what evidence. Website: https://neanderthalman.github.io/contested-past/
 
-The first topic is whether Clovis people were the first in the Americas. It asks three questions:
+There are two topics: whether Clovis people were the first in the Americas, and whether cold fusion (LENR) deserved to be dismissed. The Clovis topic asks three questions:
 
 1. Using only work from before 1997, did Clovis First already look weak?
 2. Were earlier sites rejected for flaws that were tolerated at Clovis sites?
 3. Which single piece of evidence, if removed, changes the conclusion most?
 
-Most claims still come from abstracts, with the evidence behind them to be filled in. Paisley Caves, White Sands and Monte Verde have evidence from full texts. None of the three questions can be answered yet. Details: [data format](docs/data-format.md), [selection rules](docs/selection-rules.md), [reading list](docs/reading-list.md).
+Many claims still come from abstracts, with the evidence behind them to be filled in. In the Clovis topic, Paisley Caves, White Sands and Monte Verde have evidence from full texts. None of the three questions can be answered yet. Details: [data format](docs/data-format.md), [selection rules](docs/selection-rules.md), [reading list](docs/reading-list.md).
 
 ```sh
 python3 graph.py check

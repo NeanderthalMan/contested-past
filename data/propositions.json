@@ -92,5 +92,29 @@
     "text": "The Americas were settled by three successive migrations from Asia.",
     "name": "Three migrations",
     "topic": "clovis"
+  },
+  {
+    "id": "P-pd-heat",
+    "text": "Palladium loaded with deuterium can give off more heat than chemistry or measurement error explains.",
+    "name": "Excess heat from palladium",
+    "topic": "lenr"
+  },
+  {
+    "id": "P-lenr-nuclear",
+    "text": "Nuclear reactions take place in metals loaded with hydrogen or deuterium near room temperature, with no particle beam.",
+    "name": "Nuclear reactions without a beam",
+    "topic": "lenr"
+  },
+  {
+    "id": "P-nickel-heat",
+    "text": "Nickel or its alloys, heated in hydrogen, can give off more heat than chemistry or measurement error explains.",
+    "name": "Excess heat from nickel",
+    "topic": "lenr"
+  },
+  {
+    "id": "P-beam-fusion",
+    "text": "When a beam of deuterium hits a metal, the metal and the deuterium loaded into it can raise the fusion rate.",
+    "name": "Metals that boost beam-driven fusion",
+    "topic": "lenr"
   }
 ]

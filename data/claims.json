@@ -362,5 +362,322 @@
     "using": [
       "E-strat-index"
     ]
+  },
+  {
+    "id": "C-dillehay-2026-profiles",
+    "source": "dillehay-2026-paleoamerica",
+    "basis": "full",
+    "quote": "The Lepué Tephra has not been found in the strata directly beneath the MV-II occupation layer, despite extensive stratigraphic work at Monte Verde.",
+    "locator": "p. 9",
+    "text": "Decades of digging have not found the ash directly beneath the site.",
+    "stance": "disputes",
+    "target": "E-mv-ash",
+    "using": []
+  },
+  {
+    "id": "C-surovell-2026-reply",
+    "source": "surovell-2026-reply-dillehay",
+    "basis": "title",
+    "quote": "Misconceptions of the stratigraphic and landforms relations at Monte Verde: a reply to Dillehay et al.",
+    "locator": "title",
+    "text": "The critics have misunderstood the layers and landforms at Monte Verde.",
+    "stance": "disputes",
+    "target": "P-monte-verde-early",
+    "using": [],
+    "evidence_needed": "The text of the reply, above all what it says about the ash and where it was found"
+  },
+  {
+    "id": "C-fleischmann-1989",
+    "source": "fleischmann-1989",
+    "basis": "title",
+    "quote": "Electrochemically induced nuclear fusion of deuterium",
+    "locator": "title",
+    "text": "Electrolysis can make deuterium fuse.",
+    "stance": "supports",
+    "target": "P-lenr-nuclear",
+    "using": [],
+    "evidence_needed": "The heat and radiation measurements, the controls and the published corrections"
+  },
+  {
+    "id": "C-jones-1989",
+    "source": "jones-1989",
+    "basis": "abstract",
+    "quote": "a small but significant flux of neutrons is detected. Fusion of deuterons within the metal lattice may be the explanation.",
+    "locator": "abstract",
+    "text": "Palladium and titanium electrodes in heavy water give off a few neutrons, perhaps from fusion.",
+    "stance": "supports",
+    "target": "P-lenr-nuclear",
+    "using": [],
+    "evidence_needed": "The neutron spectrum, the background runs and the statistics"
+  },
+  {
+    "id": "C-lewis-1989-heat",
+    "source": "lewis-1989",
+    "basis": "abstract",
+    "quote": "no evidence has been obtained for any excess enthalpy, neutron, gamma ray, tritium or helium production",
+    "locator": "abstract",
+    "text": "Palladium cells in heavy water gave no extra heat.",
+    "stance": "disputes",
+    "target": "P-pd-heat",
+    "using": [],
+    "evidence_needed": "The calorimeter’s accuracy, how much deuterium the palladium held and how long the cells ran"
+  },
+  {
+    "id": "C-lewis-1989-nuclear",
+    "source": "lewis-1989",
+    "basis": "abstract",
+    "quote": "no evidence has been obtained for any excess enthalpy, neutron, gamma ray, tritium or helium production",
+    "locator": "abstract",
+    "text": "The same cells gave no neutrons, gamma rays, tritium or helium.",
+    "stance": "disputes",
+    "target": "P-lenr-nuclear",
+    "using": [],
+    "evidence_needed": "The detection limits for each product"
+  },
+  {
+    "id": "C-gai-1989",
+    "source": "gai-1989",
+    "basis": "abstract",
+    "quote": "No statistically significant deviation from the background was observed in either γ-ray or neutron detectors.",
+    "locator": "abstract",
+    "text": "Sensitive detectors saw nothing above background, and cosmic rays may explain many reported neutrons.",
+    "stance": "disputes",
+    "target": "P-lenr-nuclear",
+    "using": [],
+    "evidence_needed": "The cells tested, the running times and the detection limits"
+  },
+  {
+    "id": "C-williams-1989-heat",
+    "source": "williams-1989",
+    "basis": "abstract",
+    "quote": "Experiments using three different calorimeter designs and high-efficiency neutron and γ -ray detection on a wide range of materials fail to sustain the recent claims of cold fusion",
+    "locator": "abstract",
+    "text": "Three kinds of calorimeter failed to confirm the 1989 heat claims.",
+    "stance": "disputes",
+    "target": "P-pd-heat",
+    "using": [],
+    "evidence_needed": "The calorimeter errors, and the response to Miles 2014, who says terms were left out"
+  },
+  {
+    "id": "C-williams-1989-nuclear",
+    "source": "williams-1989",
+    "basis": "abstract",
+    "quote": "Spurious effects which, undetected, could have led to claims of cold fusion, include noise from neutron counters, cosmic-ray background variations",
+    "locator": "abstract",
+    "text": "Detector noise, cosmic rays and tritium enrichment can look like fusion.",
+    "stance": "disputes",
+    "target": "P-lenr-nuclear",
+    "using": [],
+    "evidence_needed": "The neutron and tritium results and their limits"
+  },
+  {
+    "id": "C-erab-1989-heat",
+    "source": "erab-1989",
+    "basis": "full",
+    "quote": "Many laboratories do not find any heat production beyond that expected from normal water electrolysis, and the overall evidence in favor of excess heat production is not convincing",
+    "locator": "PDF p. 15",
+    "text": "The evidence for excess heat was not convincing.",
+    "stance": "disputes",
+    "target": "P-pd-heat",
+    "using": [
+      "E-1989-heat"
+    ]
+  },
+  {
+    "id": "C-erab-1989-nuclear",
+    "source": "erab-1989",
+    "basis": "full",
+    "quote": "the Panel concludes that the present evidence for the discovery of a new nuclear process termed cold fusion is not persuasive",
+    "locator": "PDF p. 9",
+    "text": "The case for a new nuclear process was not persuasive, though some observations were not ruled out.",
+    "stance": "disputes",
+    "target": "P-lenr-nuclear",
+    "using": [
+      "E-1989-products"
+    ]
+  },
+  {
+    "id": "C-jones-1998",
+    "source": "jones-1998",
+    "basis": "abstract",
+    "quote": "Only the most reliable, state-of-the-art instruments could establish a new phenomenon such as cold fusion, and Miles et al. did not use such instruments.",
+    "locator": "opening text",
+    "text": "The radiation and helium reported by Miles came from faults in the measurements.",
+    "stance": "disputes",
+    "target": "P-lenr-nuclear",
+    "using": [],
+    "evidence_needed": "The full argument about helium, and the reply by Miles"
+  },
+  {
+    "id": "C-doe-2004",
+    "source": "doe-2004",
+    "basis": "full",
+    "quote": "the occurrence of low energy nuclear reactions, is not conclusively demonstrated by the evidence presented",
+    "locator": "p. 4",
+    "text": "Most reviewers did not find the evidence conclusive. They split about evenly on excess heat.",
+    "stance": "disputes",
+    "target": "P-lenr-nuclear",
+    "using": []
+  },
+  {
+    "id": "C-doe-2004-helium",
+    "source": "doe-2004",
+    "basis": "full",
+    "quote": "Contamination of apparatus or samples by air containing 4He was cited as one possible cause for false positive results in some measurements.",
+    "locator": "p. 3",
+    "text": "Helium leaking in from the air could explain some of the helium results. Some reviewers found them convincing.",
+    "stance": "disputes",
+    "target": "E-doe-helium",
+    "using": []
+  },
+  {
+    "id": "C-storms-2010-heat",
+    "source": "storms-2010",
+    "basis": "abstract",
+    "quote": "This reaction is found to produce clean energy at potentially useful levels without the harmful byproducts normally associated with a nuclear process.",
+    "locator": "abstract",
+    "text": "The reaction makes useful amounts of heat.",
+    "stance": "supports",
+    "target": "P-pd-heat",
+    "using": [],
+    "evidence_needed": "Which heat measurements the review relies on, and their controls. A free copy is at osti.gov"
+  },
+  {
+    "id": "C-storms-2010",
+    "source": "storms-2010",
+    "basis": "abstract",
+    "quote": "The evidence supports the claim that a nuclear reaction between deuterons to produce helium can occur in special materials without application of high energy.",
+    "locator": "abstract",
+    "text": "Deuterium can fuse into helium in special materials at low energy.",
+    "stance": "supports",
+    "target": "P-lenr-nuclear",
+    "using": [],
+    "evidence_needed": "Which helium and heat measurements the review relies on. A free copy is at osti.gov"
+  },
+  {
+    "id": "C-miles-2014",
+    "source": "miles-2014",
+    "basis": "full",
+    "quote": "The isoperibolic calorimetry reported by Caltech, MIT, and Harwell neglected important power terms leading to large errors.",
+    "locator": "p. 392",
+    "text": "Three well-known null results left out parts of the heat balance.",
+    "stance": "disputes",
+    "target": "E-1989-heat",
+    "using": []
+  },
+  {
+    "id": "C-valat-2015",
+    "source": "valat-2015",
+    "basis": "full",
+    "quote": "the measurement shows excess energy compared to the calibrated thermal response of 6 W in averaged value",
+    "locator": "p. 249",
+    "text": "MFMP’s copy of Celani’s wire test showed a few watts of extra heat. The authors say its size and nature are still to be verified.",
+    "stance": "supports",
+    "target": "P-nickel-heat",
+    "using": [
+      "E-mfmp-celani"
+    ]
+  },
+  {
+    "id": "C-valat-2016-glowstick",
+    "source": "valat-2016",
+    "basis": "full",
+    "quote": "a small amount of excess thermal energy and a gamma photon spectrum were generated by a system using heated nickel, lithium and hydrogen",
+    "locator": "p. 95",
+    "text": "MFMP’s GlowStick 5.2 gave a little extra heat and some gamma rays.",
+    "stance": "supports",
+    "target": "P-nickel-heat",
+    "using": [
+      "E-mfmp-glowstick"
+    ]
+  },
+  {
+    "id": "C-valat-2016-lugano",
+    "source": "valat-2016",
+    "basis": "full",
+    "quote": "the MFMP team has provided evidence of an overestimation of the results in the Lugano report",
+    "locator": "p. 95",
+    "text": "The Lugano report overstated the heat because of a wrong camera setting. A smaller effect is not ruled out.",
+    "stance": "disputes",
+    "target": "E-lugano-heat",
+    "using": [
+      "E-mfmp-dogbone"
+    ]
+  },
+  {
+    "id": "C-guffey-2016",
+    "source": "guffey-2016",
+    "basis": "full",
+    "quote": "No significant excess heat events were observed in 231 laser triggered trials across 9 cathode runs.",
+    "locator": "p. 1",
+    "text": "A close copy of a laser-triggered test did not find the reported heat.",
+    "stance": "disputes",
+    "target": "P-pd-heat",
+    "using": [
+      "E-letts-runs"
+    ]
+  },
+  {
+    "id": "C-berlinguette-2019",
+    "source": "berlinguette-2019",
+    "basis": "abstract",
+    "quote": "Here we describe our efforts, which have yet to yield any evidence of such an effect.",
+    "locator": "abstract",
+    "text": "A programme across several institutions found no sign of cold fusion.",
+    "stance": "disputes",
+    "target": "P-pd-heat",
+    "using": [],
+    "evidence_needed": "Which systems were tested, how much deuterium they held and the limits on heat"
+  },
+  {
+    "id": "C-mohazzabi-2022",
+    "source": "mohazzabi-2022",
+    "basis": "abstract",
+    "quote": "can be explained by presence of radon gas in the laboratory where the experiments were performed",
+    "locator": "abstract",
+    "text": "Radon gas in the laboratory could explain the 1989 results.",
+    "stance": "disputes",
+    "target": "P-lenr-nuclear",
+    "using": [],
+    "evidence_needed": "Whether radon could account for the heat as well as the radiation"
+  },
+  {
+    "id": "C-zhang-2024",
+    "source": "zhang-2024",
+    "basis": "full",
+    "quote": "The Pd-B cathode provided by Miles does produce excess heat.",
+    "locator": "p. 11",
+    "text": "A palladium–boron rod made extra heat in a second laboratory.",
+    "stance": "supports",
+    "target": "P-pd-heat",
+    "using": [
+      "E-zhang-heat"
+    ]
+  },
+  {
+    "id": "C-chen-2025",
+    "source": "chen-2025",
+    "basis": "full",
+    "quote": "the in situ electrochemical loading of deuterium into the palladium target resulted in a 15(2)% increase in deuterium–deuterium fusion rates",
+    "locator": "abstract",
+    "text": "Loading palladium with more deuterium raised the fusion rate under a beam by 15%.",
+    "stance": "supports",
+    "target": "P-beam-fusion",
+    "using": [
+      "E-chen-neutrons"
+    ]
+  },
+  {
+    "id": "C-karahadian-2026",
+    "source": "karahadian-2026",
+    "basis": "full",
+    "quote": "deuterium–deuterium fusion within metallic foils exhibits a pronounced reaction yield plateau",
+    "locator": "abstract",
+    "text": "In metal foils, fusion at very low beam energies is far more frequent than expected.",
+    "stance": "supports",
+    "target": "P-beam-fusion",
+    "using": [
+      "E-karahadian-yield"
+    ]
   }
 ]

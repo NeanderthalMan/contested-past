@@ -36,3 +36,4 @@ Write down the expected backtest result before running it. The idea fails its fi
 
 - 2027-01-01: added rule 4 on summary-only claims, and allowed a location other than a page number, because most of the listed papers are behind a paywall.
 - 2027-01-01: added Shillito 2020 after the list was drafted. It is open access and retests the same coprolites as Gilbert 2008 and Goldberg 2009. It postdates 1997, so the backtest is unaffected.
+- 2027-01-01: added the LENR topic. Rules 1 and 2 are about the Clovis backtest and do not apply to it. Its first sources were picked by hand from searches, with the best-known 1989 null results, both US government reviews, and both published results from the Martin Fleischmann Memorial Project. No citation rule has been applied, so the list may lean one way.

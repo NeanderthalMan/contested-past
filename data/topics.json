@@ -15,5 +15,23 @@
       20000,
       8000
     ]
+  },
+  {
+    "id": "lenr",
+    "name": "Cold fusion (LENR)",
+    "main": "P-pd-heat",
+    "title": "Did cold fusion deserve to be dismissed?",
+    "text": "In 1989 Martin Fleischmann and Stanley Pons said a tabletop cell made heat by nuclear fusion. Most laboratories that tried could not repeat it. A small field, now called low-energy nuclear reactions or LENR, kept going. This topic keeps three claims apart: that there is extra heat, that the heat is nuclear, and that metals can boost fusion driven by a beam.",
+    "scale": "published",
+    "marker": {
+      "name": "Announcement",
+      "year": 1989
+    },
+    "oldest": 1987,
+    "youngest": 2028,
+    "ticks": [
+      2010,
+      2020
+    ]
   }
 ]

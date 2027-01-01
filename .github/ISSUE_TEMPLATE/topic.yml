@@ -1,5 +1,5 @@
 name: Suggest a topic
-description: Another dispute about the ancient world.
+description: Another dispute with published evidence on more than one side.
 labels: [topic]
 body:
   - type: textarea

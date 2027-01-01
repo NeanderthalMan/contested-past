@@ -198,5 +198,115 @@
       "P-before-clovis",
       "P-friedkin-early"
     ]
+  },
+  {
+    "id": "E-1989-heat",
+    "description": "Heat measurements from many laboratories in 1989, collected by the US panel. Some reported excess heat and many found none. Known here through the panel’s report.",
+    "site": "1989 tests, many laboratories",
+    "method": "calorimetry",
+    "lineage": "1989-tests",
+    "bears_on": [
+      "P-pd-heat"
+    ]
+  },
+  {
+    "id": "E-1989-products",
+    "description": "Searches for neutrons and other fusion products in 1989, collected by the US panel. Reported neutrons were near background and about a trillion times too few to account for the heat.",
+    "site": "1989 tests, many laboratories",
+    "method": "radiation detection",
+    "lineage": "1989-tests",
+    "bears_on": [
+      "P-lenr-nuclear"
+    ]
+  },
+  {
+    "id": "E-doe-helium",
+    "description": "Helium-4 reported in 5 of 16 cells said to be producing excess heat, usually very close to background. Known here through the 2004 review, which did not find it conclusive.",
+    "site": "Helium measurements reviewed in 2004",
+    "method": "helium measurement",
+    "lineage": "helium-2004",
+    "bears_on": [
+      "P-lenr-nuclear"
+    ]
+  },
+  {
+    "id": "E-letts-runs",
+    "description": "231 laser-triggered trials on 9 palladium cathodes: average excess 6.1 ± 21.6 mW on about 10 W of input. Faults in the apparatus often shifted readings by more than 100 mW.",
+    "site": "ReResearch, California",
+    "method": "calorimetry",
+    "lineage": "reresearch",
+    "bears_on": [
+      "P-pd-heat"
+    ]
+  },
+  {
+    "id": "E-zhang-heat",
+    "description": "A palladium–boron rod in heavy water: at most 0.15 W of excess power on 3 W of input, seen after the second activation.",
+    "site": "Chinese Academy of Sciences, Beijing",
+    "method": "calorimetry",
+    "lineage": "zhang-beijing",
+    "bears_on": [
+      "P-pd-heat"
+    ]
+  },
+  {
+    "id": "E-mfmp-celani",
+    "description": "A treated constantan (copper–nickel) wire in hydrogen: about 6 W more than calibration on about 50 W of input.",
+    "site": "Martin Fleischmann Memorial Project",
+    "method": "calorimetry",
+    "lineage": "mfmp",
+    "bears_on": [
+      "P-nickel-heat"
+    ]
+  },
+  {
+    "id": "E-mfmp-glowstick",
+    "description": "GlowStick 5.2, nickel with lithium and hydrogen: about 70 W more from the fuelled side, or 1.09 times the input. The authors call this borderline once measurement error is considered.",
+    "site": "Martin Fleischmann Memorial Project",
+    "method": "calorimetry",
+    "lineage": "mfmp",
+    "bears_on": [
+      "P-nickel-heat"
+    ]
+  },
+  {
+    "id": "E-mfmp-dogbone",
+    "description": "An unfuelled copy of the Lugano reactor, filmed with the same model of thermal camera and checked with thermocouples.",
+    "site": "Martin Fleischmann Memorial Project",
+    "method": "temperature calibration",
+    "lineage": "mfmp",
+    "bears_on": [
+      "P-nickel-heat"
+    ]
+  },
+  {
+    "id": "E-lugano-heat",
+    "description": "The heat output reported for Andrea Rossi’s “HotCat” reactor in the Lugano test. Known here through the MFMP paper that re-examined it.",
+    "site": "Lugano test of the HotCat",
+    "method": "thermal camera",
+    "lineage": "lugano",
+    "bears_on": [
+      "P-nickel-heat"
+    ]
+  },
+  {
+    "id": "E-chen-neutrons",
+    "description": "Neutron counts from a palladium target under a deuterium beam rose 15(2)% when more deuterium was loaded electrochemically. Output was about a billionth of a watt on 15 W of input.",
+    "site": "Thunderbird Reactor",
+    "method": "neutron detection",
+    "lineage": "thunderbird",
+    "bears_on": [
+      "P-beam-fusion"
+    ]
+  },
+  {
+    "id": "E-karahadian-yield",
+    "description": "Fusion yields from palladium and titanium foils under a deuterium beam level off below 2 keV, when they were expected to fall away.",
+    "site": "Dual-chamber beam experiment",
+    "method": "fusion product detection",
+    "lineage": "karahadian-beam",
+    "bears_on": [
+      "P-beam-fusion"
+    ]
   }
 ]
