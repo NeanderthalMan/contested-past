@@ -1,0 +1,36 @@
+# Data format (draft)
+
+Four JSON files in `data/`, each a list of records. Python's standard library reads them, so nothing needs installing.
+
+| File | One record is | Main fields |
+|---|---|---|
+| `sources.json` | a publication | `id`, `year`, `authors`, `title`, `doi`, `expected_side`, `read` (`none`, `abstract` or `full`) |
+| `evidence.json` | a physical thing or a measurement of it | `id`, `description`, `site`, `method`, `lineage`, `depends_on` |
+| `propositions.json` | a statement people argue about | `id`, `text` |
+| `claims.json` | one source saying one thing | `id`, `source`, `quote`, `locator`, `stance`, `target`, `using` |
+
+A claim `supports` or `disputes` its `target`, which is a proposition or a piece of evidence. `using` lists the evidence it relies on. `quote` holds the author's words and `locator` the page, so anyone can check the reading.
+
+## The two fields that matter most
+
+**`lineage`** marks evidence that is not independent. Ten papers about one excavation share a lineage and count as one line of evidence.
+
+**`depends_on`** records that one piece of evidence needs another. A date on charcoal depends on the layer it came from. If the layer fails, the date falls too.
+
+## What it does not do
+
+It gives no trust score. `show` lists the independent lines on each side and who disputes them. `fragile` counts the lines left after each piece of evidence is removed. Disputed evidence still counts, because deciding that a dispute succeeds is a judgement for the reader.
+
+## Example (invented)
+
+```json
+{
+  "id": "c1",
+  "source": "smith-1980",
+  "quote": "The hearth lies below the dated surface.",
+  "locator": "p. 12",
+  "stance": "supports",
+  "target": "P-before-clovis",
+  "using": ["E-hearth-date"]
+}
+```

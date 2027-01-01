@@ -1,0 +1,252 @@
+[
+  {
+    "id": "haynes-1964",
+    "year": 1964,
+    "authors": "Haynes",
+    "title": "Fluted Projectile Points: Their Age and Dispersion",
+    "journal": "Science",
+    "doi": "10.1126/science.145.3639.1408",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "haynes-1969",
+    "year": 1969,
+    "authors": "Haynes",
+    "title": "The Earliest Americans",
+    "journal": "Science",
+    "doi": "10.1126/science.166.3906.709",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "martin-1973",
+    "year": 1973,
+    "authors": "Martin",
+    "title": "The Discovery of America",
+    "journal": "Science",
+    "doi": "10.1126/science.179.4077.969",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "adovasio-1978",
+    "year": 1978,
+    "authors": "Adovasio et al.",
+    "title": "Meadowcroft Rockshelter, 1977: An Overview",
+    "journal": "American Antiquity",
+    "doi": "10.2307/279496",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "haynes-1980",
+    "year": 1980,
+    "authors": "Haynes",
+    "title": "Paleoindian Charcoal from Meadowcroft Rockshelter: Is Contamination a Problem?",
+    "journal": "American Antiquity",
+    "doi": "10.2307/279878",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "adovasio-1980",
+    "year": 1980,
+    "authors": "Adovasio et al.",
+    "title": "Yes Virginia, It Really is That Old: A Reply to Haynes and Mead",
+    "journal": "American Antiquity",
+    "doi": "10.2307/279879",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "greenberg-1986",
+    "year": 1986,
+    "authors": "Greenberg, Turner & Zegura",
+    "title": "The Settlement of the Americas: A Comparison of the Linguistic, Dental, and Genetic Evidence",
+    "journal": "Current Anthropology",
+    "doi": "10.1086/203472",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "guidon-1986",
+    "year": 1986,
+    "authors": "Guidon & Delibrias",
+    "title": "Carbon-14 dates point to man in the Americas 32,000 years ago",
+    "journal": "Nature",
+    "doi": "10.1038/321769a0",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "dillehay-1988",
+    "year": 1988,
+    "authors": "Dillehay & Collins",
+    "title": "Early cultural evidence from Monte Verde in Chile",
+    "journal": "Nature",
+    "doi": "10.1038/332150a0",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "lynch-1990",
+    "year": 1990,
+    "authors": "Lynch",
+    "title": "Glacial-Age Man in South America? A Critical Review",
+    "journal": "American Antiquity",
+    "doi": "10.2307/281490",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "adovasio-1990",
+    "year": 1990,
+    "authors": "Adovasio et al.",
+    "title": "The Meadowcroft Rockshelter Radiocarbon Chronology 1975-1990",
+    "journal": "American Antiquity",
+    "doi": "10.2307/281652",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "dillehay-1991",
+    "year": 1991,
+    "authors": "Dillehay & Collins",
+    "title": "Monte Verde, Chile: A Comment on Lynch",
+    "journal": "American Antiquity",
+    "doi": "10.2307/281422",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "meltzer-1994",
+    "year": 1994,
+    "authors": "Meltzer, Adovasio & Dillehay",
+    "title": "On a Pleistocene human occupation at Pedra Furada, Brazil",
+    "journal": "Antiquity",
+    "doi": "10.1017/s0003598x00047414",
+    "expected_side": "unclear",
+    "read": "none"
+  },
+  {
+    "id": "meltzer-1997",
+    "year": 1997,
+    "authors": "Meltzer et al.",
+    "title": "On the Pleistocene Antiquity of Monte Verde, Southern Chile",
+    "journal": "American Antiquity",
+    "doi": "10.2307/281884",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "waters-2007",
+    "year": 2007,
+    "authors": "Waters & Stafford",
+    "title": "Redefining the Age of Clovis: Implications for the Peopling of the Americas",
+    "journal": "Science",
+    "doi": "10.1126/science.1137166",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "gilbert-2008",
+    "year": 2008,
+    "authors": "Gilbert et al.",
+    "title": "DNA from Pre-Clovis Human Coprolites in Oregon, North America",
+    "journal": "Science",
+    "doi": "10.1126/science.1154116",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "goldberg-2009",
+    "year": 2009,
+    "authors": "Goldberg, Berna & Macphail",
+    "title": "Comment on \"DNA from Pre-Clovis Human Coprolites in Oregon, North America\"",
+    "journal": "Science",
+    "doi": "10.1126/science.1167531",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "waters-2011",
+    "year": 2011,
+    "authors": "Waters et al.",
+    "title": "The Buttermilk Creek Complex and the Origins of Clovis at the Debra L. Friedkin Site, Texas",
+    "journal": "Science",
+    "doi": "10.1126/science.1201855",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "morrow-2012",
+    "year": 2012,
+    "authors": "Morrow et al.",
+    "title": "Pre-Clovis in Texas? A critical assessment of the \"Buttermilk Creek Complex\"",
+    "journal": "Journal of Archaeological Science",
+    "doi": "10.1016/j.jas.2012.05.018",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "bennett-2021",
+    "year": 2021,
+    "authors": "Bennett et al.",
+    "title": "Evidence of humans in North America during the Last Glacial Maximum",
+    "journal": "Science",
+    "doi": "10.1126/science.abg7586",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "oviatt-2022",
+    "year": 2022,
+    "authors": "Oviatt et al.",
+    "title": "A critical assessment of claims that human footprints in the Lake Otero basin, New Mexico date to the Last Glacial Maximum",
+    "journal": "Quaternary Research",
+    "doi": "10.1017/qua.2022.38",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "surovell-2022",
+    "year": 2022,
+    "authors": "Surovell et al.",
+    "title": "Late date of human arrival to North America: Continental scale differences in stratigraphic integrity of pre-13,000 BP archaeological sites",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0264092",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "holliday-2025",
+    "year": 2025,
+    "authors": "Holliday et al.",
+    "title": "Paleolake geochronology supports Last Glacial Maximum (LGM) age for human tracks at White Sands, New Mexico",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.adv4951",
+    "expected_side": "early",
+    "read": "none"
+  },
+  {
+    "id": "surovell-2026",
+    "year": 2026,
+    "authors": "Surovell et al.",
+    "title": "A mid-Holocene age for Monte Verde challenges the timeline of human colonization of South America",
+    "journal": "Science",
+    "doi": "10.1126/science.adw9217",
+    "expected_side": "late",
+    "read": "none"
+  },
+  {
+    "id": "waters-2026",
+    "year": 2026,
+    "authors": "Waters et al.",
+    "title": "Evaluation of the Geoarchaeological Study that Proposes a Middle Holocene Age for Monte Verde II, Chile",
+    "journal": "PaleoAmerica",
+    "doi": "10.1080/20555563.2026.2699013",
+    "expected_side": "unclear",
+    "read": "none"
+  }
+]
