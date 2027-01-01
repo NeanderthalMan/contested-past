@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "E-paisley-31-2-dna",
+    "description": "Human DNA reported from Paisley coprolite 1374-5/5D-31-2. Known here only through Goldberg 2009; check against Gilbert 2008.",
+    "site": "Paisley Caves, Oregon",
+    "method": "ancient DNA",
+    "lineage": "paisley-caves",
+    "bears_on": [
+      "P-paisley-early"
+    ]
+  },
+  {
+    "id": "E-paisley-31-2-structure",
+    "description": "Thin sections and infrared analysis of two subsamples of the same coprolite: mostly plant fibre, no phosphate minerals.",
+    "site": "Paisley Caves, Oregon",
+    "method": "micromorphology and FTIR",
+    "lineage": "paisley-caves",
+    "bears_on": [
+      "P-paisley-early"
+    ]
+  },
+  {
+    "id": "E-paisley-dna",
+    "description": "Human mitochondrial DNA reported from Paisley coprolites as a group. Known here only through later papers; check against Gilbert 2008.",
+    "method": "ancient DNA",
+    "site": "Paisley Caves, Oregon",
+    "lineage": "paisley-caves",
+    "bears_on": [
+      "P-paisley-early"
+    ]
+  },
+  {
+    "id": "E-paisley-31-2-lipid",
+    "description": "Lipid result for 1374-PC-5/5D-31-2a, apparently the specimen Goldberg 2009 tested: potentially carnivore, no bile acids to confirm. Dated 12,275 ± 55 and 12,400 ± 60 14C yr B.P.",
+    "method": "fecal lipid biomarkers",
+    "site": "Paisley Caves, Oregon",
+    "lineage": "paisley-caves",
+    "bears_on": [
+      "P-paisley-early"
+    ]
+  },
+  {
+    "id": "E-paisley-280-lipid",
+    "description": "Coprolite 280: human by lipids and by DNA. Dated 12,050 ± 25 and 12,165 ± 25 14C yr B.P.",
+    "method": "fecal lipid biomarkers",
+    "site": "Paisley Caves, Oregon",
+    "lineage": "paisley-caves",
+    "bears_on": [
+      "P-paisley-early"
+    ]
+  },
+  {
+    "id": "E-paisley-194-lipid",
+    "description": "Coprolite 194: human by lipids and by DNA. Dated 12,140 ± 70 and 12,260 ± 60 14C yr B.P. The authors say several coprolites share its catalog number, so they may not have tested the one that gave the DNA.",
+    "method": "fecal lipid biomarkers",
+    "site": "Paisley Caves, Oregon",
+    "lineage": "paisley-caves",
+    "bears_on": [
+      "P-paisley-early"
+    ]
+  },
+  {
+    "id": "E-paisley-282-lipid",
+    "description": "Coprolite 282: human by lipids and by DNA. Dated 11,205 ± 25 and 11,250 ± 25 14C yr B.P. Older than Clovis only if Clovis starts at 11,050 (Waters & Stafford 2007); the paper's own introduction gives 11,500.",
+    "method": "fecal lipid biomarkers",
+    "site": "Paisley Caves, Oregon",
+    "lineage": "paisley-caves",
+    "bears_on": [
+      "P-paisley-early"
+    ]
+  },
+  {
+    "id": "E-paisley-basket",
+    "description": "Bulrush fragment read as basketry, found above coprolite 185. Dated 12,273 ± 56 14C yr B.P.",
+    "method": "radiocarbon",
+    "site": "Paisley Caves, Oregon",
+    "lineage": "paisley-caves",
+    "bears_on": [
+      "P-paisley-early"
+    ]
+  }
+]

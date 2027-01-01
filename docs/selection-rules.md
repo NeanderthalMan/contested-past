@@ -35,3 +35,4 @@ Write down the expected backtest result before running it. The idea fails its fi
 ## Changes
 
 - 2027-01-01: added rule 4 on summary-only claims, and allowed a location other than a page number, because most of the listed papers are behind a paywall.
+- 2027-01-01: added Shillito 2020 after the list was drafted. It is open access and retests the same coprolites as Gilbert 2008 and Goldberg 2009. It postdates 1997, so the backtest is unaffected.

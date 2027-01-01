@@ -46,6 +46,11 @@ class GraphTest(unittest.TestCase):
         self.assertEqual(graph.lines(self.g, "P", "disputes"), {})
         self.assertEqual(graph.lines(self.g, "P-site", "disputes"), {"site-c": ["E-c"]})
 
+    def test_challenge_to_evidence_shows_on_the_general_case(self):
+        self.g["evidence"][3]["bears_on"] = ["P-site"]
+        self.assertEqual([c["id"] for c in graph.challenges(self.g, "P")], ["c4"])
+        self.assertEqual(graph.challenges(self.g, "P", 1999), [])
+
     def test_summary_claim_must_say_what_is_missing(self):
         self.g["claims"][4]["evidence_needed"] = ""
         self.assertEqual(len(graph.check(self.g)), 1)

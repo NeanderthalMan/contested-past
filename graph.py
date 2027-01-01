@@ -42,6 +42,8 @@ def check(g):
             errors.append(f"{e['id']}: lineage is missing")
         for d in e.get("depends_on", []):
             need(e["id"], d, "evidence")
+        for q in e.get("bears_on", []):
+            need(e["id"], q, "propositions")
     for p in g["propositions"]:
         for q in p.get("implies", []):
             need(p["id"], q, "propositions")
@@ -97,6 +99,14 @@ def targets(g, prop, stance):
 def pending(g, as_of=None):
     """Claims known only from a summary, or with evidence still to be filled in."""
     return [c for c in visible(g, as_of) if c.get("evidence_needed")]
+
+
+def challenges(g, prop, as_of=None):
+    """Disputes aimed at evidence that bears on prop, counted as a line or not."""
+    aims = targets(g, prop, "supports")
+    near = {e["id"] for e in g["evidence"] if aims & set(e.get("bears_on", []))}
+    return [c for c in visible(g, as_of)
+            if c["target"] in near and c["stance"] == "disputes"]
 
 
 def lines(g, prop, stance, as_of=None, removed=None):
@@ -159,6 +169,9 @@ def main(argv=None):
                 for e in ids:
                     against = [c["source"] for c in disputes(g, e, a.as_of)]
                     print(f"    {e}" + (f"  disputed by {', '.join(against)}" if against else ""))
+        print("challenges to particular evidence")
+        for c in challenges(g, a.proposition, a.as_of):
+            print(f"  {c['source']} disputes {c['target']}")
         print("not counted above: evidence still to be filled in")
         for c in pending(g, a.as_of):
             if c["target"] in targets(g, a.proposition, "supports"):

@@ -5,7 +5,7 @@ Four JSON files in `data/`, each a list of records. Python's standard library re
 | File | One record is | Main fields |
 |---|---|---|
 | `sources.json` | a publication | `id`, `year`, `authors`, `title`, `doi`, `expected_side`, `read` (`none`, `summary` or `full`) |
-| `evidence.json` | a physical thing or a measurement of it | `id`, `description`, `site`, `method`, `lineage`, `depends_on` |
+| `evidence.json` | a physical thing or a measurement of it | `id`, `description`, `site`, `method`, `lineage`, `depends_on`, `bears_on` |
 | `propositions.json` | a statement people argue about | `id`, `text`, `implies` |
 | `claims.json` | one source saying one thing | `id`, `source`, `basis`, `quote`, `locator`, `text`, `stance`, `target`, `using`, `evidence_needed` |
 
@@ -14,6 +14,8 @@ A claim `supports` or `disputes` its `target`, which is a proposition or a piece
 `disputes` covers both "this is false" and "the case for this has not been made". The `text` field says which.
 
 A proposition about one site can `imply` a general one. Support for the site then supports the general case. Doubt about the site only takes that support away; it is not evidence against the general case.
+
+`bears_on` links evidence to the proposition it concerns. It lets `show` report a challenge to one sample without treating it as a challenge to the whole site.
 
 ## Papers we cannot read yet
 

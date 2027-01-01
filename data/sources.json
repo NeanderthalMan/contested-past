@@ -167,7 +167,7 @@
     "journal": "Science",
     "doi": "10.1126/science.1167531",
     "expected_side": "late",
-    "read": "summary"
+    "read": "full"
   },
   {
     "id": "waters-2011",
@@ -188,6 +188,16 @@
     "doi": "10.1016/j.jas.2012.05.018",
     "expected_side": "late",
     "read": "none"
+  },
+  {
+    "id": "shillito-2020",
+    "year": 2020,
+    "authors": "Shillito et al.",
+    "title": "Pre-Clovis occupation of the Americas identified by human fecal biomarkers in coprolites from Paisley Caves, Oregon",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aba6404",
+    "expected_side": "early",
+    "read": "full"
   },
   {
     "id": "bennett-2021",

@@ -158,14 +158,15 @@
   {
     "id": "C-goldberg-2009",
     "source": "goldberg-2009",
-    "basis": "abstract",
-    "quote": "are difficult to reconcile with the DNA results identifying the coprolite as human",
-    "locator": "abstract",
-    "text": "Analysis of one Paisley coprolite does not fit the human identification.",
+    "basis": "full",
+    "quote": "Both sets of micromorphological and FTIR findings are incompatible with the coprolite specimen 1374-5/5D-31-2 being of human origin",
+    "locator": "p. 148-c (second page)",
+    "text": "One Paisley coprolite looks like herbivore dung, which conflicts with its human DNA result. The comment tests no other specimen.",
     "stance": "disputes",
-    "target": "P-paisley-early",
-    "using": [],
-    "evidence_needed": "Which coprolite was tested, and what the analyses showed"
+    "target": "E-paisley-31-2-dna",
+    "using": [
+      "E-paisley-31-2-structure"
+    ]
   },
   {
     "id": "C-waters-2011",
@@ -250,5 +251,45 @@
     "target": "P-monte-verde-early",
     "using": [],
     "evidence_needed": "The specific geological objections and the earlier dates relied on"
+  },
+  {
+    "id": "C-shillito-2020-human",
+    "source": "shillito-2020",
+    "basis": "full",
+    "quote": "Human occupation at Paisley Caves is now proven to 12,200 14C yr B.P. using fecal lipid biomarkers.",
+    "locator": "Discussion, last section",
+    "text": "People were at Paisley before Clovis, shown without relying on DNA.",
+    "stance": "supports",
+    "target": "P-paisley-early",
+    "using": [
+      "E-paisley-280-lipid",
+      "E-paisley-194-lipid",
+      "E-paisley-282-lipid",
+      "E-paisley-basket"
+    ]
+  },
+  {
+    "id": "C-shillito-2020-31-2",
+    "source": "shillito-2020",
+    "basis": "full",
+    "quote": "Potentially carnivore (unable to confirm due to lack of bile acids).",
+    "locator": "Table 1, note on sample 182",
+    "text": "The specimen Goldberg disputed does not look human by lipids either, though this is unconfirmed.",
+    "stance": "disputes",
+    "target": "E-paisley-31-2-dna",
+    "using": [
+      "E-paisley-31-2-lipid"
+    ]
+  },
+  {
+    "id": "C-shillito-2020-dna",
+    "source": "shillito-2020",
+    "basis": "full",
+    "quote": "Six of the coprolites classified as human using mtDNA contain fecal biomarkers indicative of carnivores.",
+    "locator": "Discussion, 'Fecal biomarker results and coprolite origins'",
+    "text": "Human DNA alone does not show a coprolite is human. The authors add that some may be false negatives of the lipid method.",
+    "stance": "disputes",
+    "target": "E-paisley-dna",
+    "using": []
   }
 ]

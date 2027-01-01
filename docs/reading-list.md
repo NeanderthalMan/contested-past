@@ -1,8 +1,8 @@
 # Candidate reading list
 
-25 publications: 13 from before 1997 and 12 from 1997 on. The same list is in `data/sources.json`.
+26 publications: 13 from before 1997 and 13 from 1997 on. The same list is in `data/sources.json`.
 
-Each DOI was looked up in Crossref on 2027-01-01. Nobody has read the full papers for this project yet; the last column shows what each claim was taken from. "Expected side" is a guess from the title and general knowledge of the debate: `early` means people arrived before Clovis, `late` means the paper defends Clovis First or questions an early site. Replace the guess once a paper has been read.
+Each DOI was looked up in Crossref on 2027-01-01. Goldberg 2009 and Shillito 2020 have been read in full by Claude, and not yet checked by a person. The last column shows what each claim was taken from. "Expected side" is a guess from the title and general knowledge of the debate: `early` means people arrived before Clovis, `late` means the paper defends Clovis First or questions an early site. Replace the guess once a paper has been read.
 
 This list is a starting point chosen by someone who knows how the debate went. The pre-1997 half must be rebuilt using the rule in [selection-rules.md](selection-rules.md) before the backtest means anything.
 
@@ -24,9 +24,10 @@ This list is a starting point chosen by someone who knows how the debate went. T
 | 1997 | Meltzer et al. | [On the Pleistocene Antiquity of Monte Verde, Southern Chile](https://doi.org/10.2307/281884) | early | abstract |
 | 2007 | Waters & Stafford | [Redefining the Age of Clovis: Implications for the Peopling of the Americas](https://doi.org/10.1126/science.1137166) | early | abstract |
 | 2008 | Gilbert et al. | [DNA from Pre-Clovis Human Coprolites in Oregon, North America](https://doi.org/10.1126/science.1154116) | early | abstract |
-| 2009 | Goldberg, Berna & Macphail | [Comment on "DNA from Pre-Clovis Human Coprolites in Oregon, North America"](https://doi.org/10.1126/science.1167531) | late | abstract |
+| 2009 | Goldberg, Berna & Macphail | [Comment on "DNA from Pre-Clovis Human Coprolites in Oregon, North America"](https://doi.org/10.1126/science.1167531) | late | full text |
 | 2011 | Waters et al. | [The Buttermilk Creek Complex and the Origins of Clovis at the Debra L. Friedkin Site, Texas](https://doi.org/10.1126/science.1201855) | early | abstract |
 | 2012 | Morrow et al. | [Pre-Clovis in Texas? A critical assessment of the "Buttermilk Creek Complex"](https://doi.org/10.1016/j.jas.2012.05.018) | late | none yet |
+| 2020 | Shillito et al. | [Pre-Clovis occupation of the Americas identified by human fecal biomarkers in coprolites from Paisley Caves, Oregon](https://doi.org/10.1126/sciadv.aba6404) | early | full text |
 | 2021 | Bennett et al. | [Evidence of humans in North America during the Last Glacial Maximum](https://doi.org/10.1126/science.abg7586) | early | editor's summary |
 | 2022 | Oviatt et al. | [A critical assessment of claims that human footprints in the Lake Otero basin, New Mexico date to the Last Glacial Maximum](https://doi.org/10.1017/qua.2022.38) | late | abstract |
 | 2022 | Surovell et al. | [Late date of human arrival to North America: Continental scale differences in stratigraphic integrity of pre-13,000 BP archaeological sites](https://doi.org/10.1371/journal.pone.0264092) | late | abstract |
@@ -41,5 +42,6 @@ This list is a starting point chosen by someone who knows how the debate went. T
 - The Monte Verde team's 2026 rebuttal is [on Zenodo](https://zenodo.org/records/20014451) and should probably be added.
 - Everything listed is in English. Much South American work is in Spanish or Portuguese.
 - Some comments and replies are missing, such as Mead (1980) on Meadowcroft, so the list does not yet meet selection rule 4.
-- Only five have a free legal copy listed in OpenAlex (checked 2027-01-01): Gilbert 2008, Goldberg 2009, Bennett 2021, Surovell 2022 and Holliday 2025. None of the pre-1997 papers do.
+- Only six have a free legal copy listed in OpenAlex (checked 2027-01-01): Gilbert 2008, Goldberg 2009, Bennett 2021, Shillito 2020, Surovell 2022 and Holliday 2025. The Gilbert copy has to be opened in a browser. None of the pre-1997 papers do.
 - Four have no claim because no abstract was found: Haynes 1969, Haynes 1980, Dillehay & Collins 1988 and Morrow 2012.
+- Two more 2009 or later Paisley papers need adding: the second 2009 comment (doi 10.1126/science.1168182) and Jenkins et al. 2012 (doi 10.1126/science.1218443).
