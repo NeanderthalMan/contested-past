@@ -42,6 +42,6 @@ This list is a starting point chosen by someone who knows how the debate went. T
 - The Monte Verde team's 2026 rebuttal is [on Zenodo](https://zenodo.org/records/20014451) and should probably be added.
 - Everything listed is in English. Much South American work is in Spanish or Portuguese.
 - Some comments and replies are missing, such as Mead (1980) on Meadowcroft, so the list does not yet meet selection rule 4.
-- Only six have a free legal copy listed in OpenAlex (checked 2027-01-01): Gilbert 2008, Goldberg 2009, Bennett 2021, Shillito 2020, Surovell 2022 and Holliday 2025. The Gilbert copy has to be opened in a browser. None of the pre-1997 papers do.
+- Only five have a confirmed free legal copy (checked 2027-01-01): Goldberg 2009, Bennett 2021, Shillito 2020, Surovell 2022 and Holliday 2025. OpenAlex also lists one for Gilbert 2008, but that page holds only the abstract and a link marked open access to the journal's own site, which is still to be tried. None of the pre-1997 papers do.
 - Four have no claim because no abstract was found: Haynes 1969, Haynes 1980, Dillehay & Collins 1988 and Morrow 2012.
 - Two more 2009 or later Paisley papers need adding: the second 2009 comment (doi 10.1126/science.1168182) and Jenkins et al. 2012 (doi 10.1126/science.1218443).
