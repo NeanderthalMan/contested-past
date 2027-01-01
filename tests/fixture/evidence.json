@@ -1,0 +1,28 @@
+[
+  {
+    "id": "E-layer",
+    "lineage": "site-a"
+  },
+  {
+    "id": "E-date",
+    "lineage": "site-a",
+    "depends_on": [
+      "E-layer"
+    ]
+  },
+  {
+    "id": "E-tool",
+    "lineage": "site-a"
+  },
+  {
+    "id": "E-b",
+    "lineage": "site-b",
+    "depends_on": [
+      "E-layer"
+    ]
+  },
+  {
+    "id": "E-c",
+    "lineage": "site-c"
+  }
+]

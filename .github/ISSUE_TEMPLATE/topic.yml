@@ -1,0 +1,18 @@
+name: Suggest a topic
+description: Another dispute about the ancient world.
+labels: [topic]
+body:
+  - type: textarea
+    id: dispute
+    attributes:
+      label: What is disputed?
+      description: The question, and the main positions on it.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Where should we start?
+      description: One or two publications from each side.
+    validations:
+      required: true

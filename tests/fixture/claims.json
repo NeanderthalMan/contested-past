@@ -1,0 +1,72 @@
+[
+  {
+    "id": "c1",
+    "source": "s1",
+    "stance": "supports",
+    "target": "P",
+    "using": [
+      "E-date",
+      "E-tool"
+    ],
+    "quote": "invented",
+    "locator": "p. 1",
+    "basis": "full"
+  },
+  {
+    "id": "c2",
+    "source": "s2",
+    "stance": "supports",
+    "target": "P",
+    "using": [
+      "E-b"
+    ],
+    "quote": "invented",
+    "locator": "p. 1",
+    "basis": "full"
+  },
+  {
+    "id": "c3",
+    "source": "s3",
+    "stance": "disputes",
+    "target": "P",
+    "using": [
+      "E-c"
+    ],
+    "quote": "invented",
+    "locator": "p. 1",
+    "basis": "full"
+  },
+  {
+    "id": "c4",
+    "source": "s3",
+    "stance": "disputes",
+    "target": "E-b",
+    "using": [],
+    "quote": "invented",
+    "locator": "p. 1",
+    "basis": "full"
+  },
+  {
+    "id": "c5",
+    "source": "s2",
+    "stance": "supports",
+    "target": "P-site",
+    "using": [],
+    "quote": "invented",
+    "locator": "abstract",
+    "basis": "abstract",
+    "evidence_needed": "dates"
+  },
+  {
+    "id": "c6",
+    "source": "s3",
+    "stance": "disputes",
+    "target": "P-site",
+    "using": [
+      "E-c"
+    ],
+    "quote": "invented",
+    "locator": "p. 2",
+    "basis": "full"
+  }
+]

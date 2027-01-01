@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q-ash",
+    "title": "Has the ash been found under Monte Verde itself?",
+    "about": "P-monte-verde-early",
+    "text": "The case for a much younger Monte Verde needs an ash layer about 11,000 years old to lie below the site. It was found in creek banks nearby and matched to the site's layers. Critics say it has not been found under the site, and some doubt it is the right ash. A trench or core at the site could settle it.",
+    "claims": [
+      "C-surovell-2026",
+      "C-dillehay-2026-ash",
+      "C-waters-2026-letter"
+    ]
+  },
+  {
+    "id": "Q-independent",
+    "title": "How independent is the 2025 White Sands study?",
+    "about": "P-white-sands-early",
+    "text": "The 2025 paper calls itself an independent study, and its dates came from two labs that had not dated the footprints. Its lead author is also an author of the original 2021 paper. The dates may well be right, but a check by a team with no shared members would add something.",
+    "claims": [
+      "C-bennett-2021",
+      "C-holliday-2025"
+    ]
+  },
+  {
+    "id": "Q-trace",
+    "title": "Do the dated lake muds really connect to the footprints?",
+    "about": "P-white-sands-early",
+    "text": "The 2025 mud dates come from trenches about a kilometre from the footprints. They count towards the footprints' age only if the beds are the same ones. That link rests on following layers and matching elevations.",
+    "claims": [
+      "C-holliday-2025"
+    ]
+  },
+  {
+    "id": "Q-282",
+    "title": "Is Paisley coprolite 282 older than Clovis?",
+    "about": "P-paisley-early",
+    "text": "The 2020 study counts three human coprolites as older than Clovis. One of them, number 282, dates to about 11,200 radiocarbon years. That is before Clovis if Clovis began about 11,050, and after it if Clovis began about 11,500, the figure in the paper's own introduction.",
+    "claims": [
+      "C-shillito-2020-human",
+      "C-waters-2007"
+    ]
+  },
+  {
+    "id": "Q-194",
+    "title": "Were both tests run on the same Paisley coprolite?",
+    "about": "P-paisley-early",
+    "text": "Number 194 is one of the two oldest coprolites identified as human in 2020. Several share its catalog number, and the authors say they cannot be certain they tested the one that gave the DNA result.",
+    "claims": [
+      "C-shillito-2020-human"
+    ]
+  },
+  {
+    "id": "Q-clovis-standard",
+    "title": "Would Clovis sites pass the same tests?",
+    "about": "P-before-clovis",
+    "text": "Early sites are rejected for mixed layers, few artifacts or doubtful dates. This graph does not yet hold excavation reports for Clovis sites, so it cannot say whether they were held to the same standard.",
+    "claims": [
+      "C-surovell-2022",
+      "C-haynes-1964",
+      "C-lynch-1990"
+    ]
+  }
+]

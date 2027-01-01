@@ -1,0 +1,13 @@
+[
+  {
+    "id": "P",
+    "text": "Invented, for tests."
+  },
+  {
+    "id": "P-site",
+    "text": "Invented.",
+    "implies": [
+      "P"
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "clovis",
+    "name": "Before Clovis?",
+    "main": "P-before-clovis",
+    "title": "Were Clovis people the first in the Americas?",
+    "text": "For decades the answer was yes, about 13,000 years ago. These sites may say otherwise. Follow each claim to its evidence, and help find what is wrong.",
+    "marker": {
+      "name": "Clovis",
+      "year": 13000
+    },
+    "oldest": 24000,
+    "youngest": 4000,
+    "ticks": [
+      20000,
+      8000
+    ]
+  }
+]

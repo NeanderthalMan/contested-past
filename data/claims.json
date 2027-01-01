@@ -1,0 +1,366 @@
+[
+  {
+    "id": "C-haynes-1964",
+    "source": "haynes-1964",
+    "basis": "abstract",
+    "quote": "Underlying deposits dating back 11,600 to 13,000 years are without evidence of human occupation.",
+    "locator": "abstract",
+    "text": "Deposits just older than Clovis show no sign of people.",
+    "stance": "disputes",
+    "target": "P-before-clovis",
+    "using": [],
+    "evidence_needed": "Which deposits were examined, at which sites, and their radiocarbon dates"
+  },
+  {
+    "id": "C-martin-1973",
+    "source": "martin-1973",
+    "basis": "abstract",
+    "quote": "The invading hunters attained their highest population density along a front that swept from Canada to the Gulf of Mexico in 350 years, and on to the tip of South America in roughly 1000 years.",
+    "locator": "abstract",
+    "text": "A model in which hunters crossed the hemisphere in about 1,000 years.",
+    "stance": "supports",
+    "target": "P-rapid-spread",
+    "using": [],
+    "evidence_needed": "The model's inputs and the extinction dates it is compared with"
+  },
+  {
+    "id": "C-adovasio-1978",
+    "source": "adovasio-1978",
+    "basis": "abstract",
+    "quote": "The 11 well-defined stratigraphic units identified at the site span at least 16,000 years and perhaps 19,000 years of intermittent occupation",
+    "locator": "abstract",
+    "text": "Meadowcroft was occupied on and off for at least 16,000 years.",
+    "stance": "supports",
+    "target": "P-meadowcroft-early",
+    "using": [],
+    "evidence_needed": "Radiocarbon dates by stratum, and the artifacts found with them"
+  },
+  {
+    "id": "C-adovasio-1980",
+    "source": "adovasio-1980",
+    "basis": "abstract",
+    "quote": "the radiocarbon dates for middle and lower Stratum IIa are not discordant with either the associated fauna, flora, and artifacts or with the known geological history of the Cross Creek drainage",
+    "locator": "abstract",
+    "text": "The early Meadowcroft dates fit the other finds and the local geology.",
+    "stance": "supports",
+    "target": "P-meadowcroft-early",
+    "using": [],
+    "evidence_needed": "Stratum IIa dates, fauna and flora"
+  },
+  {
+    "id": "C-greenberg-1986",
+    "source": "greenberg-1986",
+    "basis": "abstract",
+    "quote": "The three groups are hypothesized as representing the settlement of the New World by successive migrations from Asia.",
+    "locator": "abstract",
+    "text": "Language, teeth and genes point to three migrations.",
+    "stance": "supports",
+    "target": "P-three-migrations",
+    "using": [],
+    "evidence_needed": "The linguistic, dental and genetic data, and the dates proposed for each migration"
+  },
+  {
+    "id": "C-guidon-1986",
+    "source": "guidon-1986",
+    "basis": "title",
+    "quote": "Carbon-14 dates point to man in the Americas 32,000 years ago",
+    "locator": "title",
+    "text": "Radiocarbon dates put people in the Americas 32,000 years ago.",
+    "stance": "supports",
+    "target": "P-before-clovis",
+    "using": [],
+    "evidence_needed": "The site, the dated samples and how they are tied to people"
+  },
+  {
+    "id": "C-lynch-1990",
+    "source": "lynch-1990",
+    "basis": "abstract",
+    "quote": "we still lack the absolutely certain case that would be necessary to support the hypothesis of glacial-age occupation",
+    "locator": "abstract",
+    "text": "No South American site yet proves glacial-age occupation.",
+    "stance": "disputes",
+    "target": "P-before-clovis",
+    "using": [],
+    "evidence_needed": "The objection made to each site reviewed"
+  },
+  {
+    "id": "C-adovasio-1990",
+    "source": "adovasio-1990",
+    "basis": "abstract",
+    "quote": "Native Americans were present in southwestern Pennsylvania by 14,000–14,500 years ago",
+    "locator": "abstract",
+    "text": "Meadowcroft shows people in Pennsylvania by 14,000 to 14,500 years ago. The abstract does not say whether these are calendar or radiocarbon years.",
+    "stance": "supports",
+    "target": "P-meadowcroft-early",
+    "using": [],
+    "evidence_needed": "The Oxford AMS dates and the contamination tests"
+  },
+  {
+    "id": "C-dillehay-1991",
+    "source": "dillehay-1991",
+    "basis": "abstract",
+    "quote": "Lynch’s interpretations are refuted on the grounds that he is unfamiliar with the site, that he reviewed obsolete publications, and that he often misrepresented material in these publications.",
+    "locator": "abstract",
+    "text": "Lynch's objections to Monte Verde rest on errors.",
+    "stance": "supports",
+    "target": "P-monte-verde-early",
+    "using": [],
+    "evidence_needed": "The stratigraphy, dates and artifacts reviewed in reply"
+  },
+  {
+    "id": "C-meltzer-1994",
+    "source": "meltzer-1994",
+    "basis": "abstract",
+    "quote": "The last decades of fieldwork have not decisively upset the long-held view that the settlement of the Americas occurred in the very latest Pleistocene",
+    "locator": "abstract",
+    "text": "Fieldwork so far has not overturned the late-settlement view, though some sites may prove older.",
+    "stance": "disputes",
+    "target": "P-before-clovis",
+    "using": [],
+    "evidence_needed": "The authors' assessment of the Pedra Furada artifacts and hearths; the abstract gives no verdict on that site"
+  },
+  {
+    "id": "C-meltzer-1997",
+    "source": "meltzer-1997",
+    "basis": "abstract",
+    "quote": "It is the consensus of that group that the MV-II occupation at the site is both archaeological and 12,500 years old, as T. Dillehay has argued.",
+    "locator": "abstract",
+    "text": "Visiting specialists agreed that MV-II is a real site and 12,500 radiocarbon years old.",
+    "stance": "supports",
+    "target": "P-monte-verde-early",
+    "using": [],
+    "evidence_needed": "What the group examined, and which dates it relied on"
+  },
+  {
+    "id": "C-waters-2007",
+    "source": "waters-2007",
+    "basis": "abstract",
+    "quote": "The revised age range for Clovis overlaps non-Clovis sites in North and South America.",
+    "locator": "abstract",
+    "text": "Clovis is younger and shorter than thought, and overlaps with non-Clovis sites.",
+    "stance": "supports",
+    "target": "P-before-clovis",
+    "using": [],
+    "evidence_needed": "The revised Clovis dates and the list of overlapping sites"
+  },
+  {
+    "id": "C-gilbert-2008",
+    "source": "gilbert-2008",
+    "basis": "abstract",
+    "quote": "The dates of the coprolites are >1000 14 C years earlier than currently accepted dates for the Clovis complex.",
+    "locator": "abstract",
+    "text": "Dated human coprolites at Paisley are over 1,000 radiocarbon years older than Clovis.",
+    "stance": "supports",
+    "target": "P-paisley-early",
+    "using": [],
+    "evidence_needed": "Each coprolite's date, DNA result and contamination controls"
+  },
+  {
+    "id": "C-goldberg-2009",
+    "source": "goldberg-2009",
+    "basis": "full",
+    "quote": "Both sets of micromorphological and FTIR findings are incompatible with the coprolite specimen 1374-5/5D-31-2 being of human origin",
+    "locator": "p. 148-c (second page)",
+    "text": "One Paisley coprolite looks like herbivore dung, which conflicts with its human DNA result. The comment tests no other specimen.",
+    "stance": "disputes",
+    "target": "E-paisley-31-2-dna",
+    "using": [
+      "E-paisley-31-2-structure"
+    ]
+  },
+  {
+    "id": "C-waters-2011",
+    "source": "waters-2011",
+    "basis": "abstract",
+    "quote": "A large artifact assemblage dating to 15,000 years ago lies beneath a Clovis assemblage in central Texas.",
+    "locator": "abstract",
+    "text": "Artifacts about 15,000 years old lie below a Clovis layer.",
+    "stance": "supports",
+    "target": "P-friedkin-early",
+    "using": [],
+    "evidence_needed": "The dates and their method, and tests for artifacts moving between layers"
+  },
+  {
+    "id": "C-bennett-2021",
+    "source": "bennett-2021",
+    "basis": "full",
+    "quote": "Our results indicate that humans were present on the landscape by at least ~23 ka with evidence of occupation spanning approximately two millennia.",
+    "locator": "accepted manuscript, p. 2",
+    "text": "Footprints among dated seed layers put people at White Sands about 23,000 years ago.",
+    "stance": "supports",
+    "target": "P-white-sands-early",
+    "using": [
+      "E-ws-tracks",
+      "E-ws-seeds"
+    ]
+  },
+  {
+    "id": "C-oviatt-2022",
+    "source": "oviatt-2022",
+    "basis": "abstract",
+    "quote": "the ages have larger uncertainties than has been reported",
+    "locator": "abstract",
+    "text": "The dated seeds may look too old because of old carbon in the water.",
+    "stance": "disputes",
+    "target": "E-ws-seeds",
+    "using": [],
+    "evidence_needed": "The Malpais Spring comparison and the reservoir estimate"
+  },
+  {
+    "id": "C-surovell-2022",
+    "source": "surovell-2022",
+    "basis": "full",
+    "quote": "there is no evidence for a stratigraphically discrete archaeological occupation with large numbers of artifacts before 13,000 BP in the New World except those in Beringia",
+    "locator": "p. 12",
+    "text": "South of the ice, no site older than Clovis has a clean, separate layer with many artifacts.",
+    "stance": "disputes",
+    "target": "P-before-clovis",
+    "using": [
+      "E-strat-index"
+    ]
+  },
+  {
+    "id": "C-holliday-2025",
+    "source": "holliday-2025",
+    "basis": "full",
+    "quote": "Twenty-six radiocarbon dates on two sample materials (21 palustrine mud and 5 Ruppia seeds) determined by two labs not involved in the track dating establish the geochronology reported here.",
+    "locator": "Results, 'Geochronology'",
+    "text": "Dates on lake mud, from other labs, agree with the age of the footprint layers.",
+    "stance": "supports",
+    "target": "P-white-sands-early",
+    "using": [
+      "E-ws-mud",
+      "E-ws-trace",
+      "E-ws-tracks"
+    ]
+  },
+  {
+    "id": "C-surovell-2026",
+    "source": "surovell-2026",
+    "basis": "abstract",
+    "quote": "Monte Verde cannot be older than the Middle Holocene (8200 to 4200 years B.P.)",
+    "locator": "abstract",
+    "text": "Monte Verde is thousands of years younger than Clovis.",
+    "stance": "disputes",
+    "target": "P-monte-verde-early",
+    "using": [],
+    "evidence_needed": "The ash layer, the dated exposures and how they connect to MV-II"
+  },
+  {
+    "id": "C-waters-2026",
+    "source": "waters-2026",
+    "basis": "abstract",
+    "quote": "The geological evidence and scenarios they present are flawed and inadequate to support their claim.",
+    "locator": "abstract",
+    "text": "The 2026 redating fails, and MV-II is about 14,400 years old.",
+    "stance": "supports",
+    "target": "P-monte-verde-early",
+    "using": [],
+    "evidence_needed": "The specific geological objections and the earlier dates relied on"
+  },
+  {
+    "id": "C-shillito-2020-human",
+    "source": "shillito-2020",
+    "basis": "full",
+    "quote": "Human occupation at Paisley Caves is now proven to 12,200 14C yr B.P. using fecal lipid biomarkers.",
+    "locator": "Discussion, last section",
+    "text": "People were at Paisley before Clovis, shown without relying on DNA.",
+    "stance": "supports",
+    "target": "P-paisley-early",
+    "using": [
+      "E-paisley-280-lipid",
+      "E-paisley-194-lipid",
+      "E-paisley-282-lipid",
+      "E-paisley-basket"
+    ]
+  },
+  {
+    "id": "C-shillito-2020-31-2",
+    "source": "shillito-2020",
+    "basis": "full",
+    "quote": "Potentially carnivore (unable to confirm due to lack of bile acids).",
+    "locator": "Table 1, note on sample 182",
+    "text": "The specimen Goldberg disputed does not look human by lipids either, though this is unconfirmed.",
+    "stance": "disputes",
+    "target": "E-paisley-31-2-dna",
+    "using": [
+      "E-paisley-31-2-lipid"
+    ]
+  },
+  {
+    "id": "C-shillito-2020-dna",
+    "source": "shillito-2020",
+    "basis": "full",
+    "quote": "Six of the coprolites classified as human using mtDNA contain fecal biomarkers indicative of carnivores.",
+    "locator": "Discussion, 'Fecal biomarker results and coprolite origins'",
+    "text": "Human DNA alone does not show a coprolite is human. The authors add that some may be false negatives of the lipid method.",
+    "stance": "disputes",
+    "target": "E-paisley-dna",
+    "using": []
+  },
+  {
+    "id": "C-dillehay-2026-age",
+    "source": "dillehay-2026",
+    "basis": "full",
+    "quote": "Together, these independent datasets confirm the late Pleistocene age of the MV-II occupation.",
+    "locator": "Three Critiques PDF, p. 4",
+    "text": "Dates on many materials, and the layout of the finds, show an intact site about 14,500 years old.",
+    "stance": "supports",
+    "target": "P-monte-verde-early",
+    "using": [
+      "E-mv-dates",
+      "E-mv-layout"
+    ]
+  },
+  {
+    "id": "C-dillehay-2026-ash",
+    "source": "dillehay-2026",
+    "basis": "full",
+    "quote": "there is no ~11 ka Lepué Tephra below the MV-II archaeological site",
+    "locator": "Three Critiques PDF, p. 3",
+    "text": "The ash is not under the site, and the peat layers used to link them are different ones.",
+    "stance": "disputes",
+    "target": "E-mv-ash",
+    "using": []
+  },
+  {
+    "id": "C-waters-2026-letter",
+    "source": "waters-2026-letter",
+    "basis": "full",
+    "quote": "But the two OSL ages show that alluvial deposition occurred from ~18 to ~14.3 ka and thus the alluvial surface was present in the late Pleistocene.",
+    "locator": "Three Critiques PDF, p. 1",
+    "text": "The 2026 team's own sand dates show the site's surface already existed before Clovis.",
+    "stance": "disputes",
+    "target": "E-mv-ash",
+    "using": [
+      "E-mv-sands"
+    ]
+  },
+  {
+    "id": "C-meltzer-2026",
+    "source": "meltzer-2026",
+    "basis": "full",
+    "quote": "multiple lines of genetic evidence – uniparental and genomic – from present-day and ancient individuals that independently support a pre-Clovis occupation of the Americas",
+    "locator": "Three Critiques PDF, p. 5",
+    "text": "Genetic dates point to people before Clovis, whatever the age of Monte Verde.",
+    "stance": "supports",
+    "target": "P-before-clovis",
+    "using": [
+      "E-gen-split",
+      "E-gen-growth"
+    ]
+  },
+  {
+    "id": "C-surovell-2022-friedkin",
+    "source": "surovell-2022",
+    "basis": "full",
+    "quote": "lowest ASI of any observed site at 0.045",
+    "locator": "p. 10",
+    "text": "Friedkin's layers look the most mixed of any site tested, so its early artifacts may have moved down from above.",
+    "stance": "disputes",
+    "target": "P-friedkin-early",
+    "using": [
+      "E-strat-index"
+    ]
+  }
+]

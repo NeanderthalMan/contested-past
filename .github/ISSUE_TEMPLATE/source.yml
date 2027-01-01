@@ -1,0 +1,18 @@
+name: Suggest a source
+description: A publication that should be in the graph.
+labels: [source]
+body:
+  - type: input
+    id: work
+    attributes:
+      label: Publication
+      description: Authors, year, title and DOI or link.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it add?
+      description: Which claim does it support or dispute, and with what evidence?
+    validations:
+      required: true
