@@ -1,0 +1,18 @@
+name: Ask or answer a question
+description: Anything about the evidence that does not fit the other forms.
+labels: [question]
+body:
+  - type: input
+    id: about
+    attributes:
+      label: What is it about?
+      description: A question id, a claim id or a site.
+    validations:
+      required: false
+  - type: textarea
+    id: text
+    attributes:
+      label: Your question or answer
+      description: Give a source where you can.
+    validations:
+      required: true

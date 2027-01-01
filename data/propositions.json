@@ -1,49 +1,88 @@
 [
   {
     "id": "P-before-clovis",
-    "text": "People were in the Americas south of the ice sheets before the earliest Clovis sites."
+    "text": "People were in the Americas south of the ice sheets before the earliest Clovis sites.",
+    "name": "People before Clovis"
   },
   {
     "id": "P-meadowcroft-early",
     "text": "People used Meadowcroft Rockshelter, Pennsylvania, before Clovis.",
     "implies": [
       "P-before-clovis"
-    ]
+    ],
+    "name": "Meadowcroft Rockshelter",
+    "age": {
+      "from": 14500,
+      "to": 14000,
+      "claim": "C-adovasio-1990",
+      "note": "may be radiocarbon years, which would make it older"
+    }
   },
   {
     "id": "P-monte-verde-early",
     "text": "The MV-II occupation at Monte Verde, Chile, is older than Clovis.",
     "implies": [
       "P-before-clovis"
-    ]
+    ],
+    "name": "Monte Verde",
+    "age": {
+      "from": 14600,
+      "to": 14200,
+      "claim": "C-dillehay-2026-age"
+    },
+    "rival_age": {
+      "from": 8200,
+      "to": 4200,
+      "claim": "C-surovell-2026"
+    }
   },
   {
     "id": "P-paisley-early",
     "text": "People were at the Paisley Caves, Oregon, before Clovis.",
     "implies": [
       "P-before-clovis"
-    ]
+    ],
+    "name": "Paisley Caves",
+    "age": {
+      "from": 14600,
+      "to": 14600,
+      "claim": "C-meltzer-2026"
+    }
   },
   {
     "id": "P-friedkin-early",
     "text": "The Debra L. Friedkin site, Texas, has artifacts older than Clovis.",
     "implies": [
       "P-before-clovis"
-    ]
+    ],
+    "name": "Debra L. Friedkin site",
+    "age": {
+      "from": 15000,
+      "to": 15000,
+      "claim": "C-waters-2011"
+    }
   },
   {
     "id": "P-white-sands-early",
     "text": "The White Sands footprints, New Mexico, date to the Last Glacial Maximum.",
     "implies": [
       "P-before-clovis"
-    ]
+    ],
+    "name": "White Sands footprints",
+    "age": {
+      "from": 23000,
+      "to": 21000,
+      "claim": "C-bennett-2021"
+    }
   },
   {
     "id": "P-rapid-spread",
-    "text": "The first people spread through the Americas in roughly 1,000 years and hunted its large animals to extinction."
+    "text": "The first people spread through the Americas in roughly 1,000 years and hunted its large animals to extinction.",
+    "name": "Fast spread and overkill"
   },
   {
     "id": "P-three-migrations",
-    "text": "The Americas were settled by three successive migrations from Asia."
+    "text": "The Americas were settled by three successive migrations from Asia.",
+    "name": "Three migrations"
   }
 ]

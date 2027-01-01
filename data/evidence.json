@@ -78,5 +78,125 @@
     "bears_on": [
       "P-paisley-early"
     ]
+  },
+  {
+    "id": "E-ws-tracks",
+    "description": "61 human footprints on several buried surfaces at Locality 2.",
+    "site": "White Sands, New Mexico",
+    "method": "excavation",
+    "lineage": "white-sands",
+    "bears_on": [
+      "P-white-sands-early"
+    ]
+  },
+  {
+    "id": "E-ws-seeds",
+    "description": "11 radiocarbon ages on ditch-grass (Ruppia) seeds from layers among the footprints: about 22,900 to 21,100 years old.",
+    "site": "White Sands, New Mexico",
+    "method": "radiocarbon",
+    "lineage": "white-sands",
+    "bears_on": [
+      "P-white-sands-early"
+    ],
+    "depends_on": [
+      "E-ws-tracks"
+    ]
+  },
+  {
+    "id": "E-ws-trace",
+    "description": "Beds followed about 1,000 m from the 2025 study's trenches to the footprint layers, by eye and by elevation.",
+    "site": "White Sands, New Mexico",
+    "method": "stratigraphy",
+    "lineage": "white-sands",
+    "bears_on": [
+      "P-white-sands-early"
+    ],
+    "depends_on": [
+      "E-ws-tracks"
+    ]
+  },
+  {
+    "id": "E-ws-mud",
+    "description": "21 radiocarbon dates on wetland mud and 5 on seeds, from two labs that did not date the footprints.",
+    "site": "White Sands, New Mexico",
+    "method": "radiocarbon",
+    "lineage": "white-sands",
+    "bears_on": [
+      "P-white-sands-early"
+    ],
+    "depends_on": [
+      "E-ws-trace"
+    ]
+  },
+  {
+    "id": "E-mv-dates",
+    "description": "Radiocarbon dates on seaweed, wood artifacts, bone and hearth charcoal from the site: about 14,200 to 14,600 years old. Known here through the team's 2026 summary; check against the site reports.",
+    "site": "Monte Verde, Chile",
+    "method": "radiocarbon",
+    "lineage": "monte-verde",
+    "bears_on": [
+      "P-monte-verde-early"
+    ]
+  },
+  {
+    "id": "E-mv-layout",
+    "description": "Bones, hearths, wooden structures and plant remains arranged in a layer 2–3 cm thick. Known here through the team's 2026 summary; check against the site reports.",
+    "site": "Monte Verde, Chile",
+    "method": "excavation",
+    "lineage": "monte-verde",
+    "bears_on": [
+      "P-monte-verde-early"
+    ]
+  },
+  {
+    "id": "E-mv-ash",
+    "description": "Volcanic ash about 11,000 years old, found in creek banks near the site and matched to a level below it by Surovell et al. 2026. Known here through that paper's abstract and its critics.",
+    "site": "Monte Verde, Chile",
+    "method": "tephra and stratigraphy",
+    "lineage": "chinchihuapi-creek",
+    "bears_on": [
+      "P-monte-verde-early"
+    ]
+  },
+  {
+    "id": "E-mv-sands",
+    "description": "Two luminescence ages from Surovell et al. 2026 on creek sands near the site: 18,100 ± 1,400 and 14,300 ± 1,200 years. Known here through Waters et al. 2026.",
+    "site": "Monte Verde, Chile",
+    "method": "luminescence",
+    "lineage": "chinchihuapi-creek",
+    "bears_on": [
+      "P-monte-verde-early"
+    ]
+  },
+  {
+    "id": "E-gen-split",
+    "description": "Genomes: northern and southern Native American lineages split about 15,700 years ago (95% range 14,600 to 17,500). Known here through Meltzer et al. 2026.",
+    "site": "Genetic studies",
+    "method": "genome modelling",
+    "lineage": "genetics",
+    "bears_on": [
+      "P-before-clovis"
+    ]
+  },
+  {
+    "id": "E-gen-growth",
+    "description": "Mitochondrial DNA: population began expanding by about 16,000 years ago. Known here through Meltzer et al. 2026.",
+    "site": "Genetic studies",
+    "method": "mitochondrial DNA",
+    "lineage": "genetics",
+    "bears_on": [
+      "P-before-clovis"
+    ]
+  },
+  {
+    "id": "E-strat-index",
+    "description": "Statistical test of how mixed the layers are at early sites. All three sites tested south of the ice and older than 13,000 years look mixed: Cooper's Ferry, Debra L. Friedkin and Gault. The authors say few such sites had usable data.",
+    "site": "Layer mixing at three early sites",
+    "method": "artifact depth statistics",
+    "lineage": "layer-mixing-study",
+    "bears_on": [
+      "P-before-clovis",
+      "P-friedkin-early"
+    ]
   }
 ]

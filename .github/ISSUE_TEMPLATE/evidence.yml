@@ -1,0 +1,25 @@
+name: Fill in evidence
+description: You have read a paper we know only from its summary.
+labels: [evidence]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Claim id
+      description: For example C-lynch-1990.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What evidence does the paper give?
+      description: Sites, samples, dates and methods, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Short quote and page
+      description: The sentence that best states the claim. Do not paste whole pages.
+    validations:
+      required: true

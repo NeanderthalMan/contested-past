@@ -7,7 +7,10 @@
     "journal": "Science",
     "doi": "10.1126/science.145.3639.1408",
     "expected_side": "late",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "C. Vance Haynes"
+    ]
   },
   {
     "id": "haynes-1969",
@@ -17,7 +20,10 @@
     "journal": "Science",
     "doi": "10.1126/science.166.3906.709",
     "expected_side": "late",
-    "read": "none"
+    "read": "none",
+    "people": [
+      "C. Vance Haynes"
+    ]
   },
   {
     "id": "martin-1973",
@@ -27,7 +33,10 @@
     "journal": "Science",
     "doi": "10.1126/science.179.4077.969",
     "expected_side": "late",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Paul S. Martin"
+    ]
   },
   {
     "id": "adovasio-1978",
@@ -37,7 +46,13 @@
     "journal": "American Antiquity",
     "doi": "10.2307/279496",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "J. M. Adovasio",
+      "J. D. Gunn",
+      "J. Donahue",
+      "R. Stuckenrath"
+    ]
   },
   {
     "id": "haynes-1980",
@@ -47,7 +62,10 @@
     "journal": "American Antiquity",
     "doi": "10.2307/279878",
     "expected_side": "late",
-    "read": "none"
+    "read": "none",
+    "people": [
+      "C. Vance Haynes"
+    ]
   },
   {
     "id": "adovasio-1980",
@@ -57,7 +75,15 @@
     "journal": "American Antiquity",
     "doi": "10.2307/279879",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "J. M. Adovasio",
+      "J. D. Gunn",
+      "J. Donahue",
+      "R. Stuckenrath",
+      "J. E. Guilday",
+      "K. Volman"
+    ]
   },
   {
     "id": "greenberg-1986",
@@ -67,7 +93,17 @@
     "journal": "Current Anthropology",
     "doi": "10.1086/203472",
     "expected_side": "late",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Joseph H. Greenberg",
+      "Christy G. Turner",
+      "Stephen L. Zegura",
+      "Lyle Campbell",
+      "James A. Fox",
+      "W. S. Laughlin",
+      "Kenneth M. Weiss",
+      "Ellen Woolford"
+    ]
   },
   {
     "id": "guidon-1986",
@@ -77,7 +113,11 @@
     "journal": "Nature",
     "doi": "10.1038/321769a0",
     "expected_side": "early",
-    "read": "none"
+    "read": "none",
+    "people": [
+      "N. Guidon",
+      "G. Delibrias"
+    ]
   },
   {
     "id": "dillehay-1988",
@@ -87,7 +127,11 @@
     "journal": "Nature",
     "doi": "10.1038/332150a0",
     "expected_side": "early",
-    "read": "none"
+    "read": "none",
+    "people": [
+      "Tom D. Dillehay",
+      "Michael B. Collins"
+    ]
   },
   {
     "id": "lynch-1990",
@@ -97,7 +141,10 @@
     "journal": "American Antiquity",
     "doi": "10.2307/281490",
     "expected_side": "late",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Thomas F. Lynch"
+    ]
   },
   {
     "id": "adovasio-1990",
@@ -107,7 +154,12 @@
     "journal": "American Antiquity",
     "doi": "10.2307/281652",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "J. M. Adovasio",
+      "J. Donahue",
+      "R. Stuckenrath"
+    ]
   },
   {
     "id": "dillehay-1991",
@@ -117,7 +169,11 @@
     "journal": "American Antiquity",
     "doi": "10.2307/281422",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Tom D. Dillehay",
+      "Michael B. Collins"
+    ]
   },
   {
     "id": "meltzer-1994",
@@ -127,7 +183,12 @@
     "journal": "Antiquity",
     "doi": "10.1017/s0003598x00047414",
     "expected_side": "unclear",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "David J. Meltzer",
+      "James M. Adovasio",
+      "Tom D. Dillehay"
+    ]
   },
   {
     "id": "meltzer-1997",
@@ -137,7 +198,18 @@
     "journal": "American Antiquity",
     "doi": "10.2307/281884",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "David J. Meltzer",
+      "Donald K. Grayson",
+      "Gerardo Ardila",
+      "Alex W. Barker",
+      "Dena F. Dincauze",
+      "C. Vance Haynes",
+      "Francisco Mena",
+      "Lautaro Nunez",
+      "Dennis J. Stanford"
+    ]
   },
   {
     "id": "waters-2007",
@@ -147,7 +219,11 @@
     "journal": "Science",
     "doi": "10.1126/science.1137166",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Michael R. Waters",
+      "Thomas W. Stafford"
+    ]
   },
   {
     "id": "gilbert-2008",
@@ -157,7 +233,22 @@
     "journal": "Science",
     "doi": "10.1126/science.1154116",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "M. Thomas P. Gilbert",
+      "Dennis L. Jenkins",
+      "Anders Götherstrom",
+      "Nuria Naveran",
+      "Juan J. Sanchez",
+      "Michael Hofreiter",
+      "Philip Francis Thomsen",
+      "Jonas Binladen",
+      "Thomas F. G. Higham",
+      "Robert M. Yohe",
+      "Robert Parr",
+      "Linda Scott Cummings",
+      "Eske Willerslev"
+    ]
   },
   {
     "id": "goldberg-2009",
@@ -167,7 +258,12 @@
     "journal": "Science",
     "doi": "10.1126/science.1167531",
     "expected_side": "late",
-    "read": "full"
+    "read": "full",
+    "people": [
+      "Paul Goldberg",
+      "Francesco Berna",
+      "Richard I. Macphail"
+    ]
   },
   {
     "id": "waters-2011",
@@ -177,7 +273,22 @@
     "journal": "Science",
     "doi": "10.1126/science.1201855",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Michael R. Waters",
+      "Steven L. Forman",
+      "Thomas A. Jennings",
+      "Lee C. Nordt",
+      "Steven G. Driese",
+      "Joshua M. Feinberg",
+      "Joshua L. Keene",
+      "Jessi Halligan",
+      "Anna Lindquist",
+      "James Pierson",
+      "Charles T. Hallmark",
+      "Michael B. Collins",
+      "James E. Wiederhold"
+    ]
   },
   {
     "id": "morrow-2012",
@@ -187,7 +298,15 @@
     "journal": "Journal of Archaeological Science",
     "doi": "10.1016/j.jas.2012.05.018",
     "expected_side": "late",
-    "read": "none"
+    "read": "none",
+    "people": [
+      "Juliet E. Morrow",
+      "Stuart J. Fiedel",
+      "Donald L. Johnson",
+      "Marcel Kornfeld",
+      "Moye Rutledge",
+      "W. Raymond Wood"
+    ]
   },
   {
     "id": "shillito-2020",
@@ -197,7 +316,15 @@
     "journal": "Science Advances",
     "doi": "10.1126/sciadv.aba6404",
     "expected_side": "early",
-    "read": "full"
+    "read": "full",
+    "people": [
+      "Lisa-Marie Shillito",
+      "Helen L. Whelton",
+      "John C. Blong",
+      "Dennis L. Jenkins",
+      "Thomas J. Connolly",
+      "Ian D. Bull"
+    ]
   },
   {
     "id": "bennett-2021",
@@ -207,7 +334,24 @@
     "journal": "Science",
     "doi": "10.1126/science.abg7586",
     "expected_side": "early",
-    "read": "summary"
+    "read": "full",
+    "people": [
+      "Matthew R. Bennett",
+      "David Bustos",
+      "Jeffrey S. Pigati",
+      "Kathleen B. Springer",
+      "Thomas M. Urban",
+      "Vance T. Holliday",
+      "Sally C. Reynolds",
+      "Marcin Budka",
+      "Jeffrey S. Honke",
+      "Adam M. Hudson",
+      "Brendan Fenerty",
+      "Clare Connelly",
+      "Patrick J. Martinez",
+      "Vincent L. Santucci",
+      "Daniel Odess"
+    ]
   },
   {
     "id": "oviatt-2022",
@@ -217,7 +361,13 @@
     "journal": "Quaternary Research",
     "doi": "10.1017/qua.2022.38",
     "expected_side": "late",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Charles G. Oviatt",
+      "David B. Madsen",
+      "David Rhode",
+      "Loren G. Davis"
+    ]
   },
   {
     "id": "surovell-2022",
@@ -227,7 +377,21 @@
     "journal": "PLOS ONE",
     "doi": "10.1371/journal.pone.0264092",
     "expected_side": "late",
-    "read": "summary"
+    "read": "full",
+    "people": [
+      "Todd A. Surovell",
+      "Sarah A. Allaun",
+      "Barbara A. Crass",
+      "Joseph A. M. Gingerich",
+      "Kelly E. Graf",
+      "Charles E. Holmes",
+      "Robert L. Kelly",
+      "Marcel Kornfeld",
+      "Kathryn E. Krasinski",
+      "Mary Lou Larson",
+      "Spencer R. Pelton",
+      "Brian T. Wygal"
+    ]
   },
   {
     "id": "holliday-2025",
@@ -237,7 +401,16 @@
     "journal": "Science Advances",
     "doi": "10.1126/sciadv.adv4951",
     "expected_side": "early",
-    "read": "summary"
+    "read": "full",
+    "people": [
+      "Vance T. Holliday",
+      "Jason D. Windingstad",
+      "Jordon Bright",
+      "Bruce G. Phillips",
+      "Joel B. Butler",
+      "Ryan Breslawski",
+      "James E. Bowman"
+    ]
   },
   {
     "id": "surovell-2026",
@@ -247,7 +420,15 @@
     "journal": "Science",
     "doi": "10.1126/science.adw9217",
     "expected_side": "late",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Todd A. Surovell",
+      "César Méndez",
+      "Juan-Luis García",
+      "Christopher Lüthgens",
+      "Jay M. Thompson",
+      "Claudio Latorre"
+    ]
   },
   {
     "id": "waters-2026",
@@ -257,6 +438,80 @@
     "journal": "PaleoAmerica",
     "doi": "10.1080/20555563.2026.2699013",
     "expected_side": "early",
-    "read": "summary"
+    "read": "summary",
+    "people": [
+      "Michael R. Waters",
+      "Jessi J. Halligan",
+      "Rolfe D. Mandel",
+      "Justin A. Holcomb",
+      "Loren G. Davis",
+      "Vance T. Holliday"
+    ]
+  },
+  {
+    "id": "waters-2026-letter",
+    "year": 2026,
+    "authors": "Waters et al.",
+    "title": "Geoarchaeological Assessment of the Suggested Middle Holocene Age for Monte Verde II, Chile",
+    "journal": "Science eLetters (reader comments, screened but not peer reviewed)",
+    "url": "https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf",
+    "expected_side": "early",
+    "read": "full",
+    "people": [
+      "Michael R. Waters",
+      "Jessi J. Halligan",
+      "Rolfe D. Mandel",
+      "Justin A. Holcomb",
+      "Loren G. Davis",
+      "Vance T. Holliday"
+    ]
+  },
+  {
+    "id": "dillehay-2026",
+    "year": 2026,
+    "authors": "Dillehay et al.",
+    "title": "Geomorphological and Archaeological Evidence at Monte Verde II, Chile Supports the Claim of Human Occupation 14,500 Years Ago",
+    "journal": "Science eLetters (reader comments, screened but not peer reviewed)",
+    "url": "https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf",
+    "expected_side": "early",
+    "read": "full",
+    "people": [
+      "Tom D. Dillehay",
+      "Mario Pino",
+      "Luis Lara",
+      "Ana Abarzua",
+      "Loren Davis",
+      "David Madsen",
+      "Donald Grayson",
+      "Jack Rossen",
+      "Jorge Guzman",
+      "Jose Saavedra",
+      "Andre Sawakuchi",
+      "Jim Adovasio",
+      "Phillip Mink",
+      "Lucas Pino-Busquets",
+      "Alejandra Martel-Cea",
+      "Dexi Millafio",
+      "Javier Cerda",
+      "Antonio Perez-Balarezo"
+    ]
+  },
+  {
+    "id": "meltzer-2026",
+    "year": 2026,
+    "authors": "Meltzer et al.",
+    "title": "Genetic evidence and the peopling of the Americas: reply to Surovell et al. 2026",
+    "journal": "Science eLetters (reader comments, screened but not peer reviewed)",
+    "url": "https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf",
+    "expected_side": "early",
+    "read": "full",
+    "people": [
+      "David J. Meltzer",
+      "J. Víctor Moreno-Mayar",
+      "Thomaz Pinotti",
+      "Peter D. Heintzman",
+      "Mikkel Winther Pedersen",
+      "Eske Willerslev"
+    ]
   }
 ]

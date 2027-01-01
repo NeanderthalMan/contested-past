@@ -1,0 +1,25 @@
+name: Challenge a claim
+description: A quote, reading or date looks wrong, or later work changes it.
+labels: [challenge]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Claim id
+      description: For example C-bennett-2021. It is in the address of the link to the claim.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Say what the entry gets wrong and what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Your source
+      description: Publication, page and a short quote.
+    validations:
+      required: true

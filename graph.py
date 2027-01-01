@@ -19,13 +19,16 @@ BASES = ("title", "abstract", "editor", "full")
 
 def load(directory):
     directory = pathlib.Path(directory)
-    return {k: json.loads((directory / f"{k}.json").read_text()) for k in KINDS}
+    g = {k: json.loads((directory / f"{k}.json").read_text()) for k in KINDS}
+    questions = directory / "questions.json"
+    g["questions"] = json.loads(questions.read_text()) if questions.exists() else []
+    return g
 
 
 def check(g):
     errors, ids = [], {}
-    for kind in KINDS:
-        for row in g[kind]:
+    for kind in (*KINDS, "questions"):
+        for row in g.get(kind, []):
             if row["id"] in ids:
                 errors.append(f"{row['id']}: duplicate id")
             ids[row["id"]] = kind
@@ -61,6 +64,14 @@ def check(g):
                 errors.append(f"{c['id']}: {field} is missing")
         for e in c.get("using", []):
             need(c["id"], e, "evidence")
+    for q in g.get("questions", []):
+        need(q["id"], q.get("about"), "propositions")
+        for c in q.get("claims", []):
+            need(q["id"], c, "claims")
+    for p in g["propositions"]:
+        for age in (p.get("age"), p.get("rival_age")):
+            if age:
+                need(p["id"], age.get("claim"), "claims")
     return errors
 
 
