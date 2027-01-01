@@ -225,7 +225,7 @@ class Site:
                 if pair not in seen and other in {d["source"] for d in direct}:
                     seen.add(pair)
                     team += f"<li>{self.cite(pair[0])} and {self.cite(pair[1])}: {esc(', '.join(people))}</li>"
-        team = f"<section><h2>Papers that share authors</h2><p>Shared authors do not make a result wrong. They do mean two papers are not fully separate checks.</p><ul>{team}</ul></section>" if team else ""
+        team = f"<section><h2>Papers that share authors</h2><p>A shared author does not make a result wrong, but the two papers are not fully separate checks.</p><ul>{team}</ul></section>" if team else ""
         body = f"""<section><h1>{esc(self.name(p['id']))}</h1><p class="lead">{esc(p['text'])}</p>
 <div class="two"><div class="for"><h2>Evidence for</h2>{self.side(p['id'], 'supports', up)}</div>
 <div class="against"><h2>Evidence against</h2>{self.side(p['id'], 'disputes', up)}</div></div></section>
