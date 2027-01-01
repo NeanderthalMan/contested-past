@@ -513,5 +513,406 @@
       "Mikkel Winther Pedersen",
       "Eske Willerslev"
     ]
+  },
+  {
+    "id": "dillehay-2026-paleoamerica",
+    "year": 2026,
+    "authors": "Dillehay et al.",
+    "title": "Archaeological and Geological Evidence at Monte Verde II, Chile, Supports a Human Occupation at ∼14,500 Years Ago",
+    "journal": "PaleoAmerica",
+    "doi": "10.1080/20555563.2026.2699017",
+    "expected_side": "early",
+    "read": "full",
+    "people": [
+      "Tom D. Dillehay",
+      "Mario Pino"
+    ]
+  },
+  {
+    "id": "surovell-2026-reply-dillehay",
+    "year": 2026,
+    "authors": "Surovell et al.",
+    "title": "Misconceptions of the stratigraphic and landforms relations at Monte Verde: a reply to Dillehay et al.",
+    "journal": "Science eLetters (reader comments, screened but not peer reviewed)",
+    "url": "https://sites.google.com/view/todd-surovell",
+    "expected_side": "late",
+    "read": "none",
+    "people": [
+      "Todd A. Surovell",
+      "César Méndez",
+      "Juan-Luis García",
+      "Christopher Lüthgens",
+      "Jay M. Thompson",
+      "Claudio Latorre"
+    ]
+  },
+  {
+    "id": "surovell-2026-reply-waters",
+    "year": 2026,
+    "authors": "Surovell et al.",
+    "title": "Reply to Waters et al.: Stratigraphy, Chronology, and Redeposition at Monte Verde",
+    "journal": "Science eLetters (reader comments, screened but not peer reviewed)",
+    "url": "https://sites.google.com/view/todd-surovell",
+    "expected_side": "late",
+    "read": "none",
+    "people": [
+      "Todd A. Surovell",
+      "César Méndez",
+      "Juan-Luis García",
+      "Christopher Lüthgens",
+      "Jay M. Thompson",
+      "Claudio Latorre"
+    ]
+  },
+  {
+    "id": "fleischmann-1989",
+    "year": 1989,
+    "authors": "Fleischmann & Pons",
+    "title": "Electrochemically induced nuclear fusion of deuterium",
+    "journal": "Journal of Electroanalytical Chemistry",
+    "doi": "10.1016/0022-0728(89)80006-3",
+    "expected_side": "for",
+    "read": "none",
+    "people": [
+      "Martin Fleischmann",
+      "Stanley Pons"
+    ]
+  },
+  {
+    "id": "jones-1989",
+    "year": 1989,
+    "authors": "Jones et al.",
+    "title": "Observation of cold nuclear fusion in condensed matter",
+    "journal": "Nature",
+    "doi": "10.1038/338737a0",
+    "expected_side": "for",
+    "read": "summary",
+    "people": [
+      "S. E. Jones",
+      "E. P. Palmer",
+      "J. B. Czirr",
+      "D. L. Decker",
+      "G. L. Jensen",
+      "J. M. Thorne",
+      "S. F. Taylor",
+      "J. Rafelski"
+    ]
+  },
+  {
+    "id": "petrasso-1989",
+    "year": 1989,
+    "authors": "Petrasso et al.",
+    "title": "Measurement of γ-rays from cold fusion",
+    "journal": "Nature",
+    "doi": "10.1038/339667b0",
+    "expected_side": "against",
+    "read": "none",
+    "people": [
+      "R. D. Petrasso",
+      "X. Chen",
+      "K. W. Wenzel",
+      "R. R. Parker",
+      "C. K. Li",
+      "C. Fiore"
+    ]
+  },
+  {
+    "id": "gai-1989",
+    "year": 1989,
+    "authors": "Gai et al.",
+    "title": "Upper limits on neutron and γ-ray emission from cold fusion",
+    "journal": "Nature",
+    "doi": "10.1038/340029a0",
+    "expected_side": "against",
+    "read": "summary",
+    "people": [
+      "M. Gai"
+    ]
+  },
+  {
+    "id": "lewis-1989",
+    "year": 1989,
+    "authors": "Lewis et al.",
+    "title": "Searches for low-temperature nuclear fusion of deuterium in palladium",
+    "journal": "Nature",
+    "doi": "10.1038/340525a0",
+    "expected_side": "against",
+    "read": "summary",
+    "people": [
+      "N. S. Lewis",
+      "C. A. Barnes",
+      "M. J. Heben",
+      "A. Kumar",
+      "S. R. Lunt",
+      "G. E. McManis",
+      "G. M. Miskelly",
+      "R. M. Penner",
+      "M. J. Sailor",
+      "P. G. Santangelo",
+      "G. A. Shreve",
+      "B. J. Tufts",
+      "M. G. Youngquist",
+      "R. W. Kavanagh",
+      "S. E. Kellogg",
+      "R. B. Vogelaar",
+      "T. R. Wang",
+      "R. Kondrat",
+      "R. New"
+    ]
+  },
+  {
+    "id": "williams-1989",
+    "year": 1989,
+    "authors": "Williams et al.",
+    "title": "Upper bounds on 'cold fusion' in electrolytic cells",
+    "journal": "Nature",
+    "doi": "10.1038/342375a0",
+    "expected_side": "against",
+    "read": "summary",
+    "people": [
+      "D. E. Williams",
+      "D. J. S. Findlay",
+      "D. H. Craston",
+      "M. R. Sené",
+      "M. Bailey",
+      "S. Croft",
+      "B. W. Hooton",
+      "C. P. Jones",
+      "A. R. J. Kucernak",
+      "J. A. Mason",
+      "R. I. Taylor"
+    ]
+  },
+  {
+    "id": "erab-1989",
+    "year": 1989,
+    "authors": "US Energy Research Advisory Board",
+    "title": "Cold Fusion Research",
+    "journal": "Report to the US Department of Energy, DOE/S-0073",
+    "doi": "10.2172/5144772",
+    "expected_side": "against",
+    "read": "full",
+    "people": []
+  },
+  {
+    "id": "mckubre-1994",
+    "year": 1994,
+    "authors": "McKubre et al.",
+    "title": "Isothermal flow calorimetric investigations of the D/Pd and H/Pd systems",
+    "journal": "Journal of Electroanalytical Chemistry",
+    "doi": "10.1016/0022-0728(93)03070-6",
+    "expected_side": "for",
+    "read": "none",
+    "people": [
+      "M. C. H. McKubre",
+      "S. Crouch-Baker",
+      "R. C. Rocha-Filho",
+      "S. I. Smedley",
+      "F. L. Tanzella",
+      "T. O. Passell",
+      "J. Santucci"
+    ]
+  },
+  {
+    "id": "jones-1998",
+    "year": 1998,
+    "authors": "Jones, Hansen & Shelton",
+    "title": "An Assessment of Claims of Excess Heat in Cold Fusion Calorimetry",
+    "journal": "Journal of Physical Chemistry B",
+    "doi": "10.1021/jp962038x",
+    "expected_side": "against",
+    "read": "summary",
+    "people": [
+      "Steven E. Jones",
+      "Lee D. Hansen",
+      "David S. Shelton"
+    ]
+  },
+  {
+    "id": "miles-1998",
+    "year": 1998,
+    "authors": "Miles",
+    "title": "Reply to “Examination of Claims of Miles et al. in Pons−Fleischmann-Type Cold Fusion Experiments”",
+    "journal": "Journal of Physical Chemistry B",
+    "doi": "10.1021/jp961751j",
+    "expected_side": "for",
+    "read": "none",
+    "people": [
+      "Melvin H. Miles"
+    ]
+  },
+  {
+    "id": "doe-2004",
+    "year": 2004,
+    "authors": "US Department of Energy",
+    "title": "Report of the Review of Low Energy Nuclear Reactions",
+    "journal": "US Department of Energy, Office of Science",
+    "url": "https://www.lenr-canr.org/acrobat/DOEreportofth.pdf",
+    "expected_side": "neutral",
+    "read": "full",
+    "people": []
+  },
+  {
+    "id": "storms-2010",
+    "year": 2010,
+    "authors": "Storms",
+    "title": "Status of cold fusion (2010)",
+    "journal": "Naturwissenschaften",
+    "doi": "10.1007/s00114-010-0711-x",
+    "expected_side": "for",
+    "read": "summary",
+    "people": [
+      "Edmund Storms"
+    ]
+  },
+  {
+    "id": "miles-2014",
+    "year": 2014,
+    "authors": "Miles",
+    "title": "Examples of Isoperibolic Calorimetry in the Cold Fusion Controversy",
+    "journal": "Journal of Condensed Matter Nuclear Science",
+    "doi": "10.70923/001c.72268",
+    "expected_side": "for",
+    "read": "full",
+    "people": [
+      "Melvin H. Miles"
+    ]
+  },
+  {
+    "id": "valat-2015",
+    "year": 2015,
+    "authors": "Valat, Hunt & Greenyer",
+    "title": "Celani’s Wire Excess Heat Effect Replication",
+    "journal": "Journal of Condensed Matter Nuclear Science",
+    "doi": "10.70923/001c.72341",
+    "expected_side": "for",
+    "read": "full",
+    "people": [
+      "Mathieu Valat",
+      "Ryan Hunt",
+      "Bob Greenyer"
+    ]
+  },
+  {
+    "id": "valat-2016",
+    "year": 2016,
+    "authors": "Valat et al.",
+    "title": "Investigations of the Lugano HotCat Reactor",
+    "journal": "Journal of Condensed Matter Nuclear Science",
+    "doi": "10.70923/001c.72418",
+    "expected_side": "for",
+    "read": "full",
+    "people": [
+      "Mathieu Valat",
+      "Alan Goldwater",
+      "Bob Greenyer",
+      "Robert Higgins",
+      "Ryan Hunt"
+    ]
+  },
+  {
+    "id": "guffey-2016",
+    "year": 2016,
+    "authors": "Guffey, Tang & King",
+    "title": "Attempted Replication of Excess Heat in the Letts Dual-laser Experiment",
+    "journal": "Journal of Condensed Matter Nuclear Science",
+    "doi": "10.70923/001c.72403",
+    "expected_side": "neutral",
+    "read": "full",
+    "people": [
+      "Mason J. Guffey",
+      "Yang Tang",
+      "P. J. King"
+    ]
+  },
+  {
+    "id": "berlinguette-2019",
+    "year": 2019,
+    "authors": "Berlinguette et al.",
+    "title": "Revisiting the cold case of cold fusion",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-019-1256-6",
+    "expected_side": "neutral",
+    "read": "summary",
+    "people": [
+      "Curtis P. Berlinguette",
+      "Yet-Ming Chiang",
+      "Jeremy N. Munday",
+      "Thomas Schenkel",
+      "David K. Fork",
+      "Ross Koningstein",
+      "Matthew D. Trevithick"
+    ]
+  },
+  {
+    "id": "mohazzabi-2022",
+    "year": 2022,
+    "authors": "Mohazzabi & Schultz-Stachnik",
+    "title": "Confusion over Cold Fusion: A Possible Explanation",
+    "journal": "Journal of Applied Mathematics and Physics",
+    "doi": "10.4236/jamp.2022.1012233",
+    "expected_side": "against",
+    "read": "summary",
+    "people": [
+      "Pirooz Mohazzabi",
+      "Emma Schultz-Stachnik"
+    ]
+  },
+  {
+    "id": "zhang-2024",
+    "year": 2024,
+    "authors": "Zhang",
+    "title": "Reproduction of Excess Heat of Pd-B Cathode Measured by Seebeck Calorimeter",
+    "journal": "Journal of Condensed Matter Nuclear Science",
+    "doi": "10.70923/001c.124936",
+    "expected_side": "for",
+    "read": "full",
+    "people": [
+      "Wu-Shou Zhang"
+    ]
+  },
+  {
+    "id": "chen-2025",
+    "year": 2025,
+    "authors": "Chen et al.",
+    "title": "Electrochemical loading enhances deuterium fusion rates in a metal target",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-025-09042-7",
+    "expected_side": "neutral",
+    "read": "full",
+    "people": [
+      "Kuo-Yi Chen",
+      "Jannis Maiwald",
+      "Phil A. Schauer",
+      "Sergey Issinski",
+      "Fatima H. Garcia",
+      "Ryan Oldford",
+      "Luca Egoriti",
+      "Shota Higashino",
+      "Aref E. Vakili",
+      "Yunzhou Wen",
+      "Joseph Z. X. Koh",
+      "Thomas Schenkel",
+      "Monika Stolar",
+      "Amanda K. Brown",
+      "Curtis P. Berlinguette"
+    ]
+  },
+  {
+    "id": "karahadian-2026",
+    "year": 2026,
+    "authors": "Karahadian et al.",
+    "title": "Enhanced nuclear fusion in the sub-keV energy regime",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-74421-1",
+    "expected_side": "neutral",
+    "read": "full",
+    "people": [
+      "Micah E. Karahadian",
+      "Matthew Colborne",
+      "Arun Persaud",
+      "Thomas Schenkel",
+      "Jeremy N. Munday"
+    ]
   }
 ]

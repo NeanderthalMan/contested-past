@@ -8,7 +8,7 @@ Six JSON files in `data/`, each a list of records. Python's standard library rea
 | `evidence.json` | a physical thing or a measurement of it | `id`, `description`, `site`, `method`, `lineage`, `depends_on`, `bears_on` |
 | `propositions.json` | a statement people argue about | `id`, `topic`, `name`, `text`, `implies`, `age`, `rival_age` |
 | `claims.json` | one source saying one thing | `id`, `source`, `basis`, `quote`, `locator`, `text`, `stance`, `target`, `using`, `evidence_needed`, `checked_by` |
-| `topics.json` | one dispute, with its own page | `id`, `name`, `title`, `text`, `main`, and the timeline's range |
+| `topics.json` | one dispute, with its own page | `id`, `name`, `title`, `text`, `main`, and the timeline's range. `scale: "published"` plots claims by year of publication, for topics without ages |
 | `questions.json` | an open question shown on the site | `id`, `title`, `text`, `about`, `claims` |
 
 A claim `supports` or `disputes` its `target`, which is a proposition or a piece of evidence. `using` lists the evidence it relies on. `quote` holds the author's words and `locator` the page, so anyone can check the reading.
@@ -18,6 +18,8 @@ A claim `supports` or `disputes` its `target`, which is a proposition or a piece
 A proposition about one site can `imply` a general one. Support for the site then supports the general case. Doubt about the site only takes that support away; it is not evidence against the general case.
 
 `bears_on` links evidence to the proposition it concerns. It lets `show` report a challenge to one sample without treating it as a challenge to the whole site.
+
+`expected_side` is where a work was expected to fall before it was read: `early` or `late` for Clovis, `for`, `against` or `neutral` for LENR.
 
 ## Papers we cannot read yet
 
@@ -29,7 +31,7 @@ These claims appear separately and are never counted as lines of evidence, becau
 
 ## The two fields that matter most
 
-**`lineage`** marks evidence that is not independent. Ten papers about one excavation share a lineage and count as one line of evidence.
+**`lineage`** marks evidence that is not independent. Ten papers about one excavation share a lineage and count as one line of evidence. So do several experiments by one team.
 
 **`depends_on`** records that one piece of evidence needs another. A date on charcoal depends on the layer it came from. If the layer fails, the date falls too.
 

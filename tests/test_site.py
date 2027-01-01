@@ -90,6 +90,15 @@ class SiteTest(unittest.TestCase):
         site = build_site.Site(graph.load(ROOT / "data"))
         self.assertIn(("bennett-2021", ["Vance T. Holliday"]), site.shared("holliday-2025"))
 
+    def test_a_topic_without_ages_plots_its_claims_by_year(self):
+        g = graph.load(ROOT / "data")
+        topic = next(t for t in g["topics"] if t.get("scale") == "published")
+        page = build_site.Site(g).timeline(topic)
+        ids = {p["id"] for p in g["propositions"] if p["topic"] == topic["id"]}
+        self.assertEqual(page.count('class="track"'), len(ids))
+        track = page.split('<div class="axis">')[0]
+        self.assertEqual(track.count('<i class="dot'), sum(c["target"] in ids for c in g["claims"]))
+
 
 if __name__ == "__main__":
     unittest.main()

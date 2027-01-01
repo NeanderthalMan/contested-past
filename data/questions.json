@@ -3,18 +3,19 @@
     "id": "Q-ash",
     "title": "Has the ash been found under Monte Verde itself?",
     "about": "P-monte-verde-early",
-    "text": "The case for a much younger Monte Verde needs an ash layer about 11,000 years old to lie below the site. It was found in creek banks nearby and matched to the site's layers. Critics say it has not been found under the site, and some doubt it is the right ash. A trench or core at the site could settle it.",
+    "text": "None of the papers we have read reports it there. Surovell's team found ash in creek banks nearby and matched it to a level below the site. Dillehay's team says more than 100 profiles recorded over 50 years show no ash, and that the layers were misidentified. Surovell's team replied in June 2026, but we have not been able to read the replies. Much of the main site has washed away, though Dillehay's team says its peat survives in places, so new cores there might help. In December 2026 National Geographic reported that Dillehay had described a new, independent excavation that contradicts the redating. Its results were not yet published.",
     "claims": [
       "C-surovell-2026",
-      "C-dillehay-2026-ash",
-      "C-waters-2026-letter"
+      "C-dillehay-2026-profiles",
+      "C-waters-2026-letter",
+      "C-surovell-2026-reply"
     ]
   },
   {
     "id": "Q-independent",
     "title": "How independent is the 2025 White Sands study?",
     "about": "P-white-sands-early",
-    "text": "The 2025 paper calls itself an independent study, and its dates came from two labs that had not dated the footprints. Its lead author is also an author of the original 2021 paper. The dates may well be right, but a check by a team with no shared members would add something.",
+    "text": "Partly. The paper calls itself an independent study, and two labs that had not dated the footprints produced its dates. But its lead author, Vance Holliday, is also an author of the original 2021 paper. It thanks two more 2021 authors: Matthew Bennett for comments and a figure, and David Bustos for help with logistics. The dates may well be right, but a check by a team with no shared members would add something.",
     "claims": [
       "C-bennett-2021",
       "C-holliday-2025"
@@ -24,7 +25,7 @@
     "id": "Q-trace",
     "title": "Do the dated lake muds really connect to the footprints?",
     "about": "P-white-sands-early",
-    "text": "The 2025 mud dates come from trenches about a kilometre from the footprints. They count towards the footprints' age only if the beds are the same ones. That link rests on following layers and matching elevations.",
+    "text": "Most of the 2025 mud dates come from trenches 1 to 1.7 km north of the footprints. They count towards the footprints' age only if the beds are the same ones. That link rests on following layers for about 1,000 m and matching elevations.",
     "claims": [
       "C-holliday-2025"
     ]
@@ -57,6 +58,59 @@
       "C-surovell-2022",
       "C-haynes-1964",
       "C-lynch-1990"
+    ]
+  },
+  {
+    "id": "Q-lenr-repeat",
+    "title": "Can anyone produce the heat on demand?",
+    "about": "P-pd-heat",
+    "text": "In 2004 most of the US reviewers, including those who accepted the heat, said the effect was not repeatable. In 2024 a second laboratory reported heat from a rod supplied by Melvin Miles, who had already reported heat from this alloy. A test that other laboratories can repeat from a written recipe, with their own materials, would carry more weight.",
+    "claims": [
+      "C-doe-2004",
+      "C-zhang-2024",
+      "C-guffey-2016"
+    ]
+  },
+  {
+    "id": "Q-lenr-1989",
+    "title": "Were the 1989 null results good enough?",
+    "about": "P-pd-heat",
+    "text": "Miles argues that Caltech, MIT and Harwell left out parts of the heat balance. We have only the abstracts of the Caltech and Harwell papers, so we cannot yet check that, or say how much deuterium their palladium held.",
+    "claims": [
+      "C-miles-2014",
+      "C-lewis-1989-heat",
+      "C-williams-1989-heat"
+    ]
+  },
+  {
+    "id": "Q-lenr-control",
+    "title": "Would the same rod stay cold in ordinary water?",
+    "about": "P-pd-heat",
+    "text": "The 2024 paper shows a platinum cathode in ordinary water giving no excess heat. It does not show the palladium–boron rod itself in ordinary water. That would be a closer control.",
+    "claims": [
+      "C-zhang-2024"
+    ]
+  },
+  {
+    "id": "Q-lenr-products",
+    "title": "If the heat is nuclear, where are the products?",
+    "about": "P-lenr-nuclear",
+    "text": "Known deuterium fusion makes neutrons and tritium in amounts that are easy to detect. In 1989 the neutrons reported were about a trillion times too few for the heat. Supporters propose a reaction that makes helium instead. A 2004 review described helium in 5 of 16 cells said to be making heat, usually close to background, where a leak of air could mislead.",
+    "claims": [
+      "C-erab-1989-nuclear",
+      "C-doe-2004",
+      "C-storms-2010",
+      "C-jones-1998"
+    ]
+  },
+  {
+    "id": "Q-lenr-glowstick",
+    "title": "Has another team repeated the GlowStick result?",
+    "about": "P-nickel-heat",
+    "text": "The Martin Fleischmann Memorial Project (MFMP) works in the open and publishes its data, which makes its tests easier to copy. Its authors call their best GlowStick heat result borderline. We have not yet entered a repeat by another team, or any published null result on nickel. If you know of one, please suggest it.",
+    "claims": [
+      "C-valat-2016-glowstick",
+      "C-valat-2015"
     ]
   }
 ]
