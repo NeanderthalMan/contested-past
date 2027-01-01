@@ -12,9 +12,10 @@ These are fixed before any claims are extracted. A later change needs a dated no
 
 ## Extracting claims
 
-1. Every claim has a quotation and a page number. A claim taken from an abstract is marked that way.
+1. Every claim has a quotation and a location: a page number, or the abstract or title when that is all we have.
 2. An LLM may propose claims. A person checks each one against the paper before it is used.
 3. Record what the author said, including claims that now look wrong.
+4. A paper we cannot read still goes in, using its own abstract. Someone else's later description of it does not count as the paper's claim; it belongs to the later source and its year. Otherwise hindsight leaks into the backtest.
 
 ## Comparing standards
 
@@ -30,3 +31,7 @@ Ask the same questions of every site, Clovis or earlier:
 ## What would count as failure
 
 Write down the expected backtest result before running it. The idea fails its first test if the pre-1997 graph shows no weakness in Clovis First, or if it shows the same weakness in every position, including ones that held up.
+
+## Changes
+
+- 2027-01-01: added rule 4 on summary-only claims, and allowed a location other than a page number, because most of the listed papers are behind a paywall.

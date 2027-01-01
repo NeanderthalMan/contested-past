@@ -4,12 +4,22 @@ Four JSON files in `data/`, each a list of records. Python's standard library re
 
 | File | One record is | Main fields |
 |---|---|---|
-| `sources.json` | a publication | `id`, `year`, `authors`, `title`, `doi`, `expected_side`, `read` (`none`, `abstract` or `full`) |
+| `sources.json` | a publication | `id`, `year`, `authors`, `title`, `doi`, `expected_side`, `read` (`none`, `summary` or `full`) |
 | `evidence.json` | a physical thing or a measurement of it | `id`, `description`, `site`, `method`, `lineage`, `depends_on` |
-| `propositions.json` | a statement people argue about | `id`, `text` |
-| `claims.json` | one source saying one thing | `id`, `source`, `quote`, `locator`, `stance`, `target`, `using` |
+| `propositions.json` | a statement people argue about | `id`, `text`, `implies` |
+| `claims.json` | one source saying one thing | `id`, `source`, `basis`, `quote`, `locator`, `text`, `stance`, `target`, `using`, `evidence_needed` |
 
 A claim `supports` or `disputes` its `target`, which is a proposition or a piece of evidence. `using` lists the evidence it relies on. `quote` holds the author's words and `locator` the page, so anyone can check the reading.
+
+`disputes` covers both "this is false" and "the case for this has not been made". The `text` field says which.
+
+A proposition about one site can `imply` a general one. Support for the site then supports the general case. Doubt about the site only takes that support away; it is not evidence against the general case.
+
+## Papers we cannot read yet
+
+A paper without a free copy still goes in, with a claim taken from its summary. `basis` records where the claim came from: `title`, `abstract`, `editor` (a journal's summary, not the authors' words) or `full`. `evidence_needed` says what to look for in the paper.
+
+These claims appear separately and are never counted as lines of evidence, because an abstract says what the authors concluded and not whether it holds up. `graph.py todo` lists them. When the paper turns up, add its evidence records, fill in `using`, update the quote and page, set `basis` to `full` and remove `evidence_needed`.
 
 ## The two fields that matter most
 
@@ -27,6 +37,7 @@ It gives no trust score. `show` lists the independent lines on each side and who
 {
   "id": "c1",
   "source": "smith-1980",
+  "basis": "full",
   "quote": "The hearth lies below the dated surface.",
   "locator": "p. 12",
   "stance": "supports",

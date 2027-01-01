@@ -9,7 +9,8 @@
       "E-tool"
     ],
     "quote": "invented",
-    "locator": "p. 1"
+    "locator": "p. 1",
+    "basis": "full"
   },
   {
     "id": "c2",
@@ -20,7 +21,8 @@
       "E-b"
     ],
     "quote": "invented",
-    "locator": "p. 1"
+    "locator": "p. 1",
+    "basis": "full"
   },
   {
     "id": "c3",
@@ -31,7 +33,8 @@
       "E-c"
     ],
     "quote": "invented",
-    "locator": "p. 1"
+    "locator": "p. 1",
+    "basis": "full"
   },
   {
     "id": "c4",
@@ -40,6 +43,30 @@
     "target": "E-b",
     "using": [],
     "quote": "invented",
-    "locator": "p. 1"
+    "locator": "p. 1",
+    "basis": "full"
+  },
+  {
+    "id": "c5",
+    "source": "s2",
+    "stance": "supports",
+    "target": "P-site",
+    "using": [],
+    "quote": "invented",
+    "locator": "abstract",
+    "basis": "abstract",
+    "evidence_needed": "dates"
+  },
+  {
+    "id": "c6",
+    "source": "s3",
+    "stance": "disputes",
+    "target": "P-site",
+    "using": [
+      "E-c"
+    ],
+    "quote": "invented",
+    "locator": "p. 2",
+    "basis": "full"
   }
 ]

@@ -3,6 +3,7 @@
 
   graph.py check                     validate the data files
   graph.py show P-ID [--as-of YEAR]  what a proposition rests on
+  graph.py todo                      claims whose evidence is still to be filled in
   graph.py fragile P-ID [--as-of YEAR]  what is left after removing each piece of evidence
 Add --data DIR to read another data directory.
 """
@@ -13,6 +14,7 @@ import sys
 
 KINDS = ("sources", "evidence", "propositions", "claims")
 STANCES = ("supports", "disputes")
+BASES = ("title", "abstract", "editor", "full")
 
 
 def load(directory):
@@ -40,8 +42,15 @@ def check(g):
             errors.append(f"{e['id']}: lineage is missing")
         for d in e.get("depends_on", []):
             need(e["id"], d, "evidence")
+    for p in g["propositions"]:
+        for q in p.get("implies", []):
+            need(p["id"], q, "propositions")
     for c in g["claims"]:
         need(c["id"], c.get("source"), "sources")
+        if c.get("basis") not in BASES:
+            errors.append(f"{c['id']}: basis must be one of {BASES}")
+        elif c["basis"] != "full" and not c.get("evidence_needed"):
+            errors.append(f"{c['id']}: a summary claim must say what evidence_needed is")
         need(c["id"], c.get("target"), "propositions", "evidence")
         if c.get("stance") not in STANCES:
             errors.append(f"{c['id']}: stance must be one of {STANCES}")
@@ -69,13 +78,35 @@ def fallen(g, removed):
         gone |= more
 
 
+def targets(g, prop, stance):
+    """Propositions whose claims bear on prop.
+
+    Support for one early site supports the general case. Doubt about one site
+    only removes support, so it is not evidence against the general case.
+    """
+    found = {prop}
+    while stance == "supports":
+        more = {p["id"] for p in g["propositions"]
+                if p["id"] not in found and found & set(p.get("implies", []))}
+        if not more:
+            break
+        found |= more
+    return found
+
+
+def pending(g, as_of=None):
+    """Claims known only from a summary, or with evidence still to be filled in."""
+    return [c for c in visible(g, as_of) if c.get("evidence_needed")]
+
+
 def lines(g, prop, stance, as_of=None, removed=None):
     """Independent lines of evidence on one side: {lineage: [evidence ids]}."""
     gone = fallen(g, removed)
     lineage = {e["id"]: e["lineage"] for e in g["evidence"]}
     out = {}
+    aims = targets(g, prop, stance)
     for c in visible(g, as_of):
-        if c["target"] == prop and c["stance"] == stance:
+        if c["target"] in aims and c["stance"] == stance:
             for e in c.get("using", []):
                 if e not in gone:
                     out.setdefault(lineage[e], set()).add(e)
@@ -101,7 +132,7 @@ def fragile(g, prop, as_of=None):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", choices=("check", "show", "fragile"))
+    p.add_argument("command", choices=("check", "show", "fragile", "todo"))
     p.add_argument("proposition", nargs="?")
     p.add_argument("--as-of", type=int)
     p.add_argument("--data", default=pathlib.Path(__file__).parent / "data")
@@ -114,6 +145,10 @@ def main(argv=None):
     if a.command == "check":
         print("ok: " + ", ".join(f"{len(g[k])} {k}" for k in KINDS))
         return 0
+    if a.command == "todo":
+        for c in pending(g, a.as_of):
+            print(f"{c['id']} ({c['basis']}): {c['evidence_needed']}")
+        return 0
     if a.proposition not in {r["id"] for r in g["propositions"]}:
         p.error("give a known proposition id")
     if a.command == "show":
@@ -124,6 +159,10 @@ def main(argv=None):
                 for e in ids:
                     against = [c["source"] for c in disputes(g, e, a.as_of)]
                     print(f"    {e}" + (f"  disputed by {', '.join(against)}" if against else ""))
+        print("not counted above: evidence still to be filled in")
+        for c in pending(g, a.as_of):
+            if c["target"] in targets(g, a.proposition, "supports"):
+                print(f"  {c['source']} ({c['basis']}) {c['stance']} {c['target']}")
     else:
         print("removed  lines left supporting  lines left disputing")
         for e, yes, no in fragile(g, a.proposition, a.as_of):

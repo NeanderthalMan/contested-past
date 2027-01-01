@@ -7,7 +7,7 @@
     "journal": "Science",
     "doi": "10.1126/science.145.3639.1408",
     "expected_side": "late",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "haynes-1969",
@@ -27,7 +27,7 @@
     "journal": "Science",
     "doi": "10.1126/science.179.4077.969",
     "expected_side": "late",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "adovasio-1978",
@@ -37,7 +37,7 @@
     "journal": "American Antiquity",
     "doi": "10.2307/279496",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "haynes-1980",
@@ -57,7 +57,7 @@
     "journal": "American Antiquity",
     "doi": "10.2307/279879",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "greenberg-1986",
@@ -67,7 +67,7 @@
     "journal": "Current Anthropology",
     "doi": "10.1086/203472",
     "expected_side": "late",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "guidon-1986",
@@ -97,7 +97,7 @@
     "journal": "American Antiquity",
     "doi": "10.2307/281490",
     "expected_side": "late",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "adovasio-1990",
@@ -107,7 +107,7 @@
     "journal": "American Antiquity",
     "doi": "10.2307/281652",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "dillehay-1991",
@@ -117,7 +117,7 @@
     "journal": "American Antiquity",
     "doi": "10.2307/281422",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "meltzer-1994",
@@ -127,7 +127,7 @@
     "journal": "Antiquity",
     "doi": "10.1017/s0003598x00047414",
     "expected_side": "unclear",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "meltzer-1997",
@@ -137,7 +137,7 @@
     "journal": "American Antiquity",
     "doi": "10.2307/281884",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "waters-2007",
@@ -147,7 +147,7 @@
     "journal": "Science",
     "doi": "10.1126/science.1137166",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "gilbert-2008",
@@ -157,7 +157,7 @@
     "journal": "Science",
     "doi": "10.1126/science.1154116",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "goldberg-2009",
@@ -167,7 +167,7 @@
     "journal": "Science",
     "doi": "10.1126/science.1167531",
     "expected_side": "late",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "waters-2011",
@@ -177,7 +177,7 @@
     "journal": "Science",
     "doi": "10.1126/science.1201855",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "morrow-2012",
@@ -197,7 +197,7 @@
     "journal": "Science",
     "doi": "10.1126/science.abg7586",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "oviatt-2022",
@@ -207,7 +207,7 @@
     "journal": "Quaternary Research",
     "doi": "10.1017/qua.2022.38",
     "expected_side": "late",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "surovell-2022",
@@ -217,7 +217,7 @@
     "journal": "PLOS ONE",
     "doi": "10.1371/journal.pone.0264092",
     "expected_side": "late",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "holliday-2025",
@@ -227,7 +227,7 @@
     "journal": "Science Advances",
     "doi": "10.1126/sciadv.adv4951",
     "expected_side": "early",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "surovell-2026",
@@ -237,7 +237,7 @@
     "journal": "Science",
     "doi": "10.1126/science.adw9217",
     "expected_side": "late",
-    "read": "none"
+    "read": "summary"
   },
   {
     "id": "waters-2026",
@@ -246,7 +246,7 @@
     "title": "Evaluation of the Geoarchaeological Study that Proposes a Middle Holocene Age for Monte Verde II, Chile",
     "journal": "PaleoAmerica",
     "doi": "10.1080/20555563.2026.2699013",
-    "expected_side": "unclear",
-    "read": "none"
+    "expected_side": "early",
+    "read": "summary"
   }
 ]

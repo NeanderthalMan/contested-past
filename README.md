@@ -8,11 +8,12 @@ It asks three questions:
 2. Were earlier sites rejected for flaws that were tolerated at Clovis sites?
 3. Which single piece of evidence, if removed, changes the conclusion most?
 
-No claims have been extracted yet. The design is a draft: [data format](docs/data-format.md), [selection rules](docs/selection-rules.md), [reading list](docs/reading-list.md).
+The claims so far come from abstracts, with the evidence behind them still to be filled in, so none of the three questions can be answered yet. The design is a draft: [data format](docs/data-format.md), [selection rules](docs/selection-rules.md), [reading list](docs/reading-list.md).
 
 ```sh
 python3 graph.py check
 python3 graph.py show P-before-clovis --as-of 1996
 python3 graph.py fragile P-before-clovis
+python3 graph.py todo
 python3 tests/test_graph.py
 ```

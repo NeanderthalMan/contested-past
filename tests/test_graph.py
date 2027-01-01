@@ -34,9 +34,25 @@ class GraphTest(unittest.TestCase):
         self.assertEqual(rows, {"E-layer": (1, 1), "E-date": (2, 1), "E-tool": (2, 1),
                                 "E-b": (1, 1), "E-c": (2, 0)})
 
+    def test_summary_claims_are_listed_but_not_counted(self):
+        self.assertEqual([c["id"] for c in graph.pending(self.g)], ["c5"])
+        self.assertEqual(graph.pending(self.g, 1985), [])
+        self.assertEqual(graph.lines(self.g, "P-site", "supports"), {})
+
+    def test_site_support_counts_for_the_general_case_but_doubt_does_not(self):
+        self.g["claims"] = [c for c in self.g["claims"] if c["id"] in ("c5", "c6")]
+        self.g["claims"][0]["using"] = ["E-tool"]
+        self.assertEqual(graph.lines(self.g, "P", "supports"), {"site-a": ["E-tool"]})
+        self.assertEqual(graph.lines(self.g, "P", "disputes"), {})
+        self.assertEqual(graph.lines(self.g, "P-site", "disputes"), {"site-c": ["E-c"]})
+
+    def test_summary_claim_must_say_what_is_missing(self):
+        self.g["claims"][4]["evidence_needed"] = ""
+        self.assertEqual(len(graph.check(self.g)), 1)
+
     def test_check_catches_bad_rows(self):
         for field, bad in (("source", "nope"), ("target", "nope"), ("stance", "maybe"),
-                           ("quote", ""), ("locator", ""), ("using", ["nope"])):
+                           ("quote", ""), ("locator", ""), ("basis", "rumour"), ("using", ["nope"])):
             g = copy.deepcopy(self.g)
             g["claims"][0][field] = bad
             self.assertEqual(len(graph.check(g)), 1, field)

@@ -2,5 +2,48 @@
   {
     "id": "P-before-clovis",
     "text": "People were in the Americas south of the ice sheets before the earliest Clovis sites."
+  },
+  {
+    "id": "P-meadowcroft-early",
+    "text": "People used Meadowcroft Rockshelter, Pennsylvania, before Clovis.",
+    "implies": [
+      "P-before-clovis"
+    ]
+  },
+  {
+    "id": "P-monte-verde-early",
+    "text": "The MV-II occupation at Monte Verde, Chile, is older than Clovis.",
+    "implies": [
+      "P-before-clovis"
+    ]
+  },
+  {
+    "id": "P-paisley-early",
+    "text": "People were at the Paisley Caves, Oregon, before Clovis.",
+    "implies": [
+      "P-before-clovis"
+    ]
+  },
+  {
+    "id": "P-friedkin-early",
+    "text": "The Debra L. Friedkin site, Texas, has artifacts older than Clovis.",
+    "implies": [
+      "P-before-clovis"
+    ]
+  },
+  {
+    "id": "P-white-sands-early",
+    "text": "The White Sands footprints, New Mexico, date to the Last Glacial Maximum.",
+    "implies": [
+      "P-before-clovis"
+    ]
+  },
+  {
+    "id": "P-rapid-spread",
+    "text": "The first people spread through the Americas in roughly 1,000 years and hunted its large animals to extinction."
+  },
+  {
+    "id": "P-three-migrations",
+    "text": "The Americas were settled by three successive migrations from Asia."
   }
 ]
