@@ -1,8 +1,8 @@
-# clovis-graph
+# Contested Past
 
-A graph of who claimed what, on what evidence, in the debate over whether Clovis people were the first in the Americas.
+Who claimed what about the ancient world, and on what evidence. Website: https://neanderthalman.github.io/contested-past/
 
-It asks three questions:
+The first topic is whether Clovis people were the first in the Americas. It asks three questions:
 
 1. Using only work from before 1997, did Clovis First already look weak?
 2. Were earlier sites rejected for flaws that were tolerated at Clovis sites?
@@ -20,3 +20,7 @@ python3 -m unittest discover tests
 ```
 
 To challenge a claim or add evidence, see [CONTRIBUTING.md](CONTRIBUTING.md). The website is published only when someone runs the "Publish site" workflow by hand.
+
+## Licence
+
+Code: [MIT](LICENSE). Data in `data/`: [CC BY 4.0](data/LICENSE.md), except quotations, which belong to their authors and publishers.

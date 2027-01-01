@@ -1,13 +1,14 @@
 # Data format (draft)
 
-Five JSON files in `data/`, each a list of records. Python's standard library reads them, so nothing needs installing.
+Six JSON files in `data/`, each a list of records. Python's standard library reads them, so nothing needs installing.
 
 | File | One record is | Main fields |
 |---|---|---|
 | `sources.json` | a publication | `id`, `year`, `authors`, `people`, `title`, `doi` or `url`, `expected_side`, `read` (`none`, `summary` or `full`) |
 | `evidence.json` | a physical thing or a measurement of it | `id`, `description`, `site`, `method`, `lineage`, `depends_on`, `bears_on` |
-| `propositions.json` | a statement people argue about | `id`, `name`, `text`, `implies`, `age`, `rival_age` |
+| `propositions.json` | a statement people argue about | `id`, `topic`, `name`, `text`, `implies`, `age`, `rival_age` |
 | `claims.json` | one source saying one thing | `id`, `source`, `basis`, `quote`, `locator`, `text`, `stance`, `target`, `using`, `evidence_needed`, `checked_by` |
+| `topics.json` | one dispute, with its own page | `id`, `name`, `title`, `text`, `main`, and the timeline's range |
 | `questions.json` | an open question shown on the site | `id`, `title`, `text`, `about`, `claims` |
 
 A claim `supports` or `disputes` its `target`, which is a proposition or a piece of evidence. `using` lists the evidence it relies on. `quote` holds the author's words and `locator` the page, so anyone can check the reading.

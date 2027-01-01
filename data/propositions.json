@@ -2,7 +2,8 @@
   {
     "id": "P-before-clovis",
     "text": "People were in the Americas south of the ice sheets before the earliest Clovis sites.",
-    "name": "People before Clovis"
+    "name": "People before Clovis",
+    "topic": "clovis"
   },
   {
     "id": "P-meadowcroft-early",
@@ -16,7 +17,8 @@
       "to": 14000,
       "claim": "C-adovasio-1990",
       "note": "may be radiocarbon years, which would make it older"
-    }
+    },
+    "topic": "clovis"
   },
   {
     "id": "P-monte-verde-early",
@@ -34,7 +36,8 @@
       "from": 8200,
       "to": 4200,
       "claim": "C-surovell-2026"
-    }
+    },
+    "topic": "clovis"
   },
   {
     "id": "P-paisley-early",
@@ -47,7 +50,8 @@
       "from": 14600,
       "to": 14600,
       "claim": "C-meltzer-2026"
-    }
+    },
+    "topic": "clovis"
   },
   {
     "id": "P-friedkin-early",
@@ -60,7 +64,8 @@
       "from": 15000,
       "to": 15000,
       "claim": "C-waters-2011"
-    }
+    },
+    "topic": "clovis"
   },
   {
     "id": "P-white-sands-early",
@@ -73,16 +78,19 @@
       "from": 23000,
       "to": 21000,
       "claim": "C-bennett-2021"
-    }
+    },
+    "topic": "clovis"
   },
   {
     "id": "P-rapid-spread",
     "text": "The first people spread through the Americas in roughly 1,000 years and hunted its large animals to extinction.",
-    "name": "Fast spread and overkill"
+    "name": "Fast spread and overkill",
+    "topic": "clovis"
   },
   {
     "id": "P-three-migrations",
     "text": "The Americas were settled by three successive migrations from Asia.",
-    "name": "Three migrations"
+    "name": "Three migrations",
+    "topic": "clovis"
   }
 ]

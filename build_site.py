@@ -12,10 +12,10 @@ import urllib.parse
 import graph
 
 ROOT = pathlib.Path(__file__).resolve().parent
-REPO = "https://github.com/NeanderthalMan/clovis-graph"
+REPO = "https://github.com/NeanderthalMan/contested-past"
 BASIS = {"title": "Title only", "abstract": "Abstract only",
          "editor": "Journal's summary only", "full": "Full text"}
-OLDEST, YOUNGEST, CLOVIS = 24000, 4000, 13000
+TAGLINE = "Who claimed what about the ancient world, and on what evidence."
 
 
 def esc(x):
@@ -83,23 +83,23 @@ class Site:
     def page(self, title, body, up="", here="", hero=""):
         nav = "".join(
             f'<a href="{up}{href}"{" aria-current=page" if href == here else ""}>{label}</a>'
-            for href, label in (("index.html", "Overview"), ("sources.html", "Sources"),
+            for href, label in (("index.html", "Topics"), ("sources.html", "Sources"),
                                 ("method.html", "How it works"), ("help.html", "Take part")))
         return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
-<meta name="description" content="Who claimed what, on what evidence, about the first people in the Americas.">
+<meta name="description" content="{TAGLINE}">
 <link rel="stylesheet" href="{up}style.css"></head><body>
-<header><nav aria-label="Main"><a class="brand" href="{up}index.html">Before Clovis?</a>{nav}</nav></header>
+<header><nav aria-label="Main"><a class="brand" href="{up}index.html">Contested Past</a>{nav}</nav></header>
 {hero}<main>{body}</main>
 <footer><p>An open, unfinished project. Entries were drafted by an AI model, and each one says whether a person has checked it. Read the source before relying on one. <a href="{REPO}">Data and code</a></p></footer>
 </body></html>
 """
 
-    def timeline(self):
+    def timeline(self, topic):
         def pos(years):
-            return 100 * (OLDEST - years) / (OLDEST - YOUNGEST)
+            return 100 * (topic["oldest"] - years) / (topic["oldest"] - topic["youngest"])
 
         def bar(age, cls, label):
             left, width = pos(age["from"]), pos(age["to"]) - pos(age["from"])
@@ -110,7 +110,7 @@ class Site:
             return f"about {a:,}" if a == b else f"{a:,}–{b:,}"
 
         rows = ""
-        aged = [p for p in self.g["propositions"] if p.get("age")]
+        aged = [p for p in self.members(topic) if p.get("age")]
         for p in sorted(aged, key=lambda p: -p["age"]["from"]):
             solid = graph.lines(self.g, p["id"], "supports")
             marks = bar(p["age"], "claimed" if solid else "claimed hollow", years(p["age"]))
@@ -123,9 +123,10 @@ class Site:
             rows += (f'<li><a href="p/{p["id"]}.html">{esc(self.name(p["id"]))}</a>'
                      f'<span>{note}</span><div class="track">{marks}</div></li>')
         ticks = "".join(f'<span style="left:{pos(y):.1f}%">{y:,}</span>'
-                        for y in (20000, 8000))
-        return (f'<div class="time" style="--clovis:{pos(CLOVIS):.1f}%"><ol>{rows}</ol>'
-                f'<div class="axis">{ticks}<strong style="left:{pos(CLOVIS):.1f}%">Clovis, {CLOVIS:,}</strong></div></div>'
+                        for y in topic["ticks"])
+        mark = topic["marker"]
+        return (f'<div class="time" style="--mark:{pos(mark["year"]):.1f}%"><ol>{rows}</ol>'
+                f'<div class="axis">{ticks}<strong style="left:{pos(mark["year"]):.1f}%">{esc(mark["name"])}, {mark["year"]:,}</strong></div></div>'
                 '<p class="key"><i class="claimed"></i>claimed age, evidence entered '
                 '<i class="claimed hollow"></i>claimed age, summary only '
                 '<i class="rival"></i>rival age</p>')
@@ -161,27 +162,50 @@ class Site:
         return (f'<article id="{q["id"]}"><h3>{esc(q["title"])}</h3><p>{esc(q["text"])}</p>'
                 f'<p class="meta">See {links}. <a href="{ask}">Answer this</a></p></article>')
 
+    def members(self, topic):
+        return [p for p in self.g["propositions"] if p["topic"] == topic["id"]]
+
     def index(self):
-        main = "P-before-clovis"
+        """The home page: every topic, with its timeline."""
+        cards = ""
+        for t in self.g["topics"]:
+            ids = {p["id"] for p in self.members(t)}
+            claims = sum(self.home(c) in ids for c in self.g["claims"])
+            asks = sum(q["about"] in ids for q in self.g["questions"])
+            cards += (f'<div class="topic"><h2><a href="{t["id"]}.html">{esc(t["title"])}</a></h2>'
+                      f'<p>{plural(claims, "claim")}, {plural(asks, "open question")}</p>{self.timeline(t)}</div>')
+        hero = f"""<section class="hero"><div><h1>Who claimed what about the ancient world, and on what evidence?</h1>
+<p>Accounts of the distant past often rest on a few sites and a few papers. This site traces each claim to its source, so anyone can see what holds it up and challenge it.</p></div>{cards}</section>"""
+        body = f"""<section><h2>What you can do here</h2><div class="cards">
+<article><h3>Follow a claim</h3><p>Every entry has a quote and a source, plus the evidence behind it where we have the full paper. <a href="method.html">How it works</a></p></article>
+<article><h3>Challenge one</h3><p>If a reading is wrong or a later paper changes the picture, say so and bring a source. <a href="help.html">Take part</a></p></article>
+<article><h3>Suggest a topic</h3><p>This is the first one. Good topics have published evidence on more than one side. <a href="{issue('topic.yml', 'Topic: ')}">Suggest the next</a></p></article></div></section>"""
+        return self.page("Contested Past", body, here="index.html", hero=hero)
+
+    def topic(self, t):
+        main = t["main"]
         n_for = len(graph.lines(self.g, main, "supports"))
         n_against = len(graph.lines(self.g, main, "disputes"))
-        todo = graph.pending(self.g)
-        hero = f"""<section class="hero"><div><h1>Were Clovis people the first in the Americas?</h1>
-<p>For decades the answer was yes, about 13,000 years ago. These sites may say otherwise. Follow each claim to its evidence, and help find what is wrong.</p></div>
-{self.timeline()}</section>"""
+        ids = {p["id"] for p in self.members(t)}
+        mine = [c for c in self.g["claims"] if self.home(c) in ids]
+        todo = [c for c in graph.pending(self.g) if c in mine]
+        asks = [q for q in self.g["questions"] if q["about"] in ids]
+        hero = f"""<section class="hero"><div><h1>{esc(t["title"])}</h1>
+<p>{esc(t["text"])}</p></div>
+{self.timeline(t)}</section>"""
         others = "".join(f'<li><a href="p/{p["id"]}.html">{esc(self.name(p["id"]))}</a></li>'
-                         for p in self.g["propositions"] if not p.get("age") and p["id"] != main)
+                         for p in self.members(t) if not p.get("age") and p["id"] != main)
         body = f"""<section><h2>Where the evidence stands</h2>
 <p>This counts independent lines of evidence entered so far, not how strong they are. Samples from one site count once.</p>
-<div class="two"><div class="for"><h3><span>{n_for}</span> for people before Clovis</h3>{self.side(main, "supports")}</div>
+<div class="two"><div class="for"><h3><span>{n_for}</span> for: {esc(self.name(main).lower().replace("clovis", "Clovis"))}</h3>{self.side(main, "supports")}</div>
 <div class="against"><h3><span>{n_against}</span> against</h3>{self.side(main, "disputes")}</div></div>
 <p><a href="p/{main}.html">See every claim on this question</a></p></section>
 <section><h2>Open questions</h2><p>Weak points found while entering the papers. Specialists may already have answers to some of them.</p>
-<div class="cards">{"".join(map(self.question, self.g["questions"]))}</div></section>
+<div class="cards">{"".join(map(self.question, asks))}</div></section>
 <section><h2>What is missing</h2>
-<p>{plural(len(todo), "claim")} of {len(self.g["claims"])} come only from a summary, because we could not get the full paper. They are shown but not counted. If you have read one of the papers, <a href="help.html">you can fill in the evidence</a>.</p>
+<p>{plural(len(todo), "claim")} of {len(mine)} come only from a summary, because we could not get the full paper. They are shown but not counted. If you have read one of the papers, <a href="help.html">you can fill in the evidence</a>.</p>
 <p>Other claims in the graph:</p><ul>{others}</ul></section>"""
-        return self.page("Before Clovis? The evidence, claim by claim", body, here="index.html", hero=hero)
+        return self.page(f"{t['name']} – Contested Past", body, hero=hero)
 
     def claim(self, c, up):
         s = self.sources[c["source"]]
@@ -226,11 +250,11 @@ class Site:
                     seen.add(pair)
                     team += f"<li>{self.cite(pair[0])} and {self.cite(pair[1])}: {esc(', '.join(people))}</li>"
         team = f"<section><h2>Papers that share authors</h2><p>A shared author does not make a result wrong, but the two papers are not fully separate checks.</p><ul>{team}</ul></section>" if team else ""
-        body = f"""<section><h1>{esc(self.name(p['id']))}</h1><p class="lead">{esc(p['text'])}</p>
+        body = f"""<section><p class="meta"><a href="{up}{p['topic']}.html">{esc(next(t["name"] for t in self.g["topics"] if t["id"] == p["topic"]))}</a></p><h1>{esc(self.name(p['id']))}</h1><p class="lead">{esc(p['text'])}</p>
 <div class="two"><div class="for"><h2>Evidence for</h2>{self.side(p['id'], 'supports', up)}</div>
 <div class="against"><h2>Evidence against</h2>{self.side(p['id'], 'disputes', up)}</div></div></section>
 {qs}<section><h2>Claims, oldest first</h2>{''.join(self.claim(c, up) for c in direct)}</section>{sites}{team}"""
-        return self.page(f"{self.name(p['id'])} – Before Clovis?", body, up)
+        return self.page(f"{self.name(p['id'])} – Contested Past", body, up)
 
     def source_page(self):
         rows = ""
@@ -243,7 +267,7 @@ class Site:
                      f'<p class="meta">{self.cite(s["id"])} · {esc(s["journal"])} · {state} · Claims on: {links}</p></li>')
         body = f"""<section><h1>Sources</h1><p class="lead">{len(self.g['sources'])} publications, oldest first. Where a paper is behind a paywall, its claim comes from the summary.</p>
 <ul class="sources">{rows}</ul></section>"""
-        return self.page("Sources – Before Clovis?", body, here="sources.html")
+        return self.page("Sources – Contested Past", body, here="sources.html")
 
     def method(self):
         body = f"""<section><h1>How it works</h1>
@@ -256,8 +280,8 @@ class Site:
 <li>The papers were chosen by someone who knew how the debate went, so the list may lean one way. It is also all in English.</li>
 <li>Some evidence is known only through a later paper that describes it. Those entries say so.</li>
 <li>Ages are calendar years unless marked as radiocarbon years (14C).</li></ul>
-<h2>Use the data</h2><p>Download the files: {', '.join(f'<a href="data/{k}.json">{k}</a>' for k in (*graph.KINDS, 'questions'))}. The <a href="{REPO}/blob/main/docs/data-format.md">format</a> and <a href="{REPO}/blob/main/docs/selection-rules.md">selection rules</a> are in the repository.</p></section>"""
-        return self.page("How it works – Before Clovis?", body, here="method.html")
+<h2>Use the data</h2><p>Download the files: {', '.join(f'<a href="data/{k}.json">{k}</a>' for k in (*graph.KINDS, 'questions', 'topics'))}. They are free to reuse with credit under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; quotations stay under their publishers' copyright. The <a href="{REPO}/blob/main/docs/data-format.md">format</a> and <a href="{REPO}/blob/main/docs/selection-rules.md">selection rules</a> are in the repository.</p></section>"""
+        return self.page("How it works – Contested Past", body, here="method.html")
 
     def help(self):
         need = "".join(f'<li>{self.claim_link(c["id"])}: {esc(c["evidence_needed"])}</li>' for c in graph.pending(self.g))
@@ -267,12 +291,13 @@ class Site:
 <article><h3>Challenge a claim</h3><p>A quote is wrong, a reading is unfair, or a later paper changes the picture.</p><p><a href="{issue('challenge.yml', 'Challenge: ')}">Open the form</a></p></article>
 <article><h3>Fill in evidence</h3><p>You have read a paper we know only from its summary.</p><p><a href="{issue('evidence.yml', 'Evidence: ')}">Open the form</a></p></article>
 <article><h3>Suggest a source</h3><p>Especially Clovis site reports, and work in Spanish or Portuguese.</p><p><a href="{issue('source.yml', 'Source: ')}">Open the form</a></p></article>
+<article><h3>Suggest a topic</h3><p>Another dispute about the ancient world, with published evidence on more than one side.</p><p><a href="{issue('topic.yml', 'Topic: ')}">Open the form</a></p></article>
 <article><h3>Ask or answer a question</h3><p>Anything about the evidence that does not fit the other forms.</p><p><a href="{issue('discuss.yml', 'Question: ')}">Open the form</a></p></article></div>
 <h2>Ground rules</h2><ul><li>Bring a source: a publication, a page and a short quote.</li><li>Argue about the evidence, not the people.</li>
 <li>Alternative theories are welcome and face the same tests. A gap in one account is not evidence for another.</li>
 <li>Do not post whole papers, or the exact location of a protected site.</li></ul>
 <h2>Papers we need someone to read</h2><ul>{need}</ul></section>"""
-        return self.page("Take part – Before Clovis?", body, here="help.html")
+        return self.page("Take part – Contested Past", body, here="help.html")
 
 
 def build(data, out):
@@ -284,6 +309,7 @@ def build(data, out):
     (out / "p").mkdir(parents=True, exist_ok=True)
     pages = {"index.html": site.index(), "sources.html": site.source_page(),
              "method.html": site.method(), "help.html": site.help()}
+    pages.update({f"{t['id']}.html": site.topic(t) for t in g["topics"]})
     pages.update({f"p/{p['id']}.html": site.proposition(p) for p in g["propositions"]})
     for name, text in pages.items():
         (out / name).write_text(text, encoding="utf-8")

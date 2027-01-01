@@ -17,3 +17,5 @@ python3 build_site.py
 - Alternative theories are welcome and face the same tests. A gap in one account is not evidence for another.
 - Do not post whole papers, or the exact location of a protected site.
 - If an AI tool helped you read a paper, say so, and compare the entry with the paper yourself. Put your name in `checked_by` only if you did.
+
+By contributing you agree that your additions to `data/` are shared under CC BY 4.0 and your code under the MIT licence.
