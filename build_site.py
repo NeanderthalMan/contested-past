@@ -12,10 +12,10 @@ import urllib.parse
 import graph
 
 ROOT = pathlib.Path(__file__).resolve().parent
-REPO = "https://github.com/NeanderthalMan/contested-past"
+REPO = "https://github.com/NeanderthalMan/on-what-evidence"
 BASIS = {"title": "Title only", "abstract": "Abstract only",
          "editor": "Journal's summary only", "full": "Full text"}
-TAGLINE = "Who claimed what, and on what evidence."
+TAGLINE = "Who claimed what, and why they thought so."
 
 
 def esc(x):
@@ -91,7 +91,7 @@ class Site:
 <title>{esc(title)}</title>
 <meta name="description" content="{TAGLINE}">
 <link rel="stylesheet" href="{up}style.css"></head><body>
-<header><nav aria-label="Main"><a class="brand" href="{up}index.html">Contested Past</a>{nav}</nav></header>
+<header><nav aria-label="Main"><a class="brand" href="{up}index.html">On What Evidence</a>{nav}</nav></header>
 {hero}<main>{body}</main>
 <footer><p>An open, unfinished project. Entries were drafted by an AI model, and each one says whether a person has checked it. Read the source before relying on one. <a href="{REPO}">Data and code</a></p></footer>
 </body></html>
@@ -205,13 +205,13 @@ class Site:
             asks = sum(q["about"] in ids for q in self.g["questions"])
             cards += (f'<div class="topic"><h2><a href="{t["id"]}.html">{esc(t["title"])}</a></h2>'
                       f'<p>{plural(claims, "claim")}, {plural(asks, "open question")}</p>{self.timeline(t)}</div>')
-        hero = f"""<section class="hero"><div><h1>Who claimed what, and on what evidence?</h1>
+        hero = f"""<section class="hero"><div><h1>Who claimed what, and why did they think so?</h1>
 <p>Settled stories often rest on a few sites, a few experiments and a few papers. This site traces each claim to its source, so anyone can see what holds it up and challenge it.</p></div>{cards}</section>"""
         body = f"""<section><h2>What you can do here</h2><div class="cards">
 <article><h3>Follow a claim</h3><p>Every entry has a quote and a source, plus the evidence behind it where we have the full paper. <a href="method.html">How it works</a></p></article>
 <article><h3>Challenge one</h3><p>If a reading is wrong or a later paper changes the picture, say so and bring a source. <a href="help.html">Take part</a></p></article>
 <article><h3>Suggest a topic</h3><p>Good topics have published evidence on more than one side. <a href="{issue('topic.yml', 'Topic: ')}">Suggest the next</a></p></article></div></section>"""
-        return self.page("Contested Past", body, here="index.html", hero=hero)
+        return self.page("On What Evidence", body, here="index.html", hero=hero)
 
     def topic(self, t):
         main = t["main"]
@@ -236,7 +236,7 @@ class Site:
 <section><h2>What is missing</h2>
 <p>{plural(len(todo), "claim")} of {len(mine)} come only from a summary, because nobody has entered the full paper yet. They are shown but not counted. If you have read one of the papers, <a href="help.html">you can fill in the evidence</a>.</p>
 {f"<p>Other claims in the graph:</p><ul>{others}</ul>" if others else ""}</section>"""
-        return self.page(f"{t['name']} – Contested Past", body, hero=hero)
+        return self.page(f"{t['name']} – On What Evidence", body, hero=hero)
 
     def claim(self, c, up):
         s = self.sources[c["source"]]
@@ -285,7 +285,7 @@ class Site:
 <div class="two"><div class="for"><h2>Evidence for</h2>{self.side(p['id'], 'supports', up)}</div>
 <div class="against"><h2>Evidence against</h2>{self.side(p['id'], 'disputes', up)}</div></div></section>
 {qs}<section><h2>Claims, oldest first</h2>{''.join(self.claim(c, up) for c in direct)}</section>{sites}{team}"""
-        return self.page(f"{self.name(p['id'])} – Contested Past", body, up)
+        return self.page(f"{self.name(p['id'])} – On What Evidence", body, up)
 
     def source_page(self):
         rows = ""
@@ -298,7 +298,7 @@ class Site:
                      f'<p class="meta">{self.cite(s["id"])} · {esc(s["journal"])} · {state} · Claims on: {links}</p></li>')
         body = f"""<section><h1>Sources</h1><p class="lead">{len(self.g['sources'])} publications, oldest first. Where we have not read the full paper, usually because of a paywall, its claim comes from the summary.</p>
 <ul class="sources">{rows}</ul></section>"""
-        return self.page("Sources – Contested Past", body, here="sources.html")
+        return self.page("Sources – On What Evidence", body, here="sources.html")
 
     def method(self):
         body = f"""<section><h1>How it works</h1>
@@ -313,7 +313,7 @@ class Site:
 <li>Some evidence is known only through a later paper that describes it. Those entries say so.</li>
 <li>Ages are calendar years unless marked as radiocarbon years (14C).</li></ul>
 <h2>Use the data</h2><p>Download the files: {', '.join(f'<a href="data/{k}.json">{k}</a>' for k in (*graph.KINDS, 'questions', 'topics'))}. They are free to reuse with credit under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; quotations stay under their publishers' copyright. The <a href="{REPO}/blob/main/docs/data-format.md">format</a> and <a href="{REPO}/blob/main/docs/selection-rules.md">selection rules</a> are in the repository.</p></section>"""
-        return self.page("How it works – Contested Past", body, here="method.html")
+        return self.page("How it works – On What Evidence", body, here="method.html")
 
     def help(self):
         need = "".join(f'<li>{self.claim_link(c["id"])}: {esc(c["evidence_needed"])}</li>' for c in graph.pending(self.g))
@@ -329,7 +329,7 @@ class Site:
 <li>Alternative theories are welcome and face the same tests. A gap in one account is not evidence for another.</li>
 <li>Do not post whole papers, or the exact location of a protected site.</li></ul>
 <h2>Papers we need someone to read</h2><ul>{need}</ul></section>"""
-        return self.page("Take part – Contested Past", body, here="help.html")
+        return self.page("Take part – On What Evidence", body, here="help.html")
 
 
 def build(data, out):

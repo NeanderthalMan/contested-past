@@ -1,6 +1,6 @@
-# Contested Past
+# On What Evidence
 
-Who claimed what, and on what evidence. Website: https://neanderthalman.github.io/contested-past/
+Who claimed what, and why they thought so. Website: https://neanderthalman.github.io/on-what-evidence/
 
 There are two topics: whether Clovis people were the first in the Americas, and whether cold fusion (LENR) deserved to be dismissed. The Clovis topic asks three questions:
 
